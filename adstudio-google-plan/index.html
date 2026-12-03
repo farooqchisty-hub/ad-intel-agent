@@ -1,0 +1,1368 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad Studio Google and YouTube plan</title>
+<meta name="description" content="Launch plan for Brevo Ad Studio on Google Search, YouTube and remarketing: high-intent ecommerce store owners only.">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#5d5d58;--line:#e4e1d8;--card:#fff;--acc:#006a43;--th:#f2f0ea}
+@media (prefers-color-scheme:dark){:root{--bg:#121412;--fg:#e9e8e3;--mut:#a3a39b;--line:#2c2f2c;--card:#1a1d1a;--acc:#6fd3a3;--th:#202420}}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:32px 16px 80px}
+.kicker{color:var(--acc);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:8px 0 12px} h2{font-size:24px;margin:48px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:19px;margin:28px 0 8px} h4{font-size:16px;margin:22px 0 6px;color:var(--acc)}
+a{color:var(--acc)} p,li{max-width:78ch} .meta{color:var(--mut);font-size:14px}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:20px 0}
+nav.toc ol{margin:6px 0 0;padding-left:20px} nav.toc li{margin:3px 0}
+.tw{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px} th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:600;white-space:nowrap} tr:last-child td{border-bottom:0}
+</style></head><body><div class="wrap">
+<div class="kicker">Brevo Ad Studio · Google plan · draft 3 Dec 2026</div>
+<h1 id="top" id="buy-store-owner-intent-not-cheap-sign-ups">Buy Store-Owner Intent, Not Cheap Sign-Ups</h1>
+<p>Brevo Ad Studio should enter Google in a fixed order. First comes a measurement gate. Then a small Search program on exact and phrase match, aimed at the cheapest high-intent pockets: AI UGC and product-video terms, competitor pricing and review searches, UK and CA, and the brand. A capped US core campaign runs alongside it, together with one YouTube Demand Gen prospecting campaign that shows Ad Radar's run-day proof on screen, plus remarketing by funnel stage. Every channel is judged on cost per trial start and cost per paid customer, never on raw sign-ups. The constraint is hard. The buy-ready English Search pool for an AI ad maker is only about 12,110 US searches a month across ten ad groups, and the ecommerce-qualified slice is about 590 (<a target="_blank" rel="noopener" href="https://developers.google.com/google-ads/api/rest/reference/rest/v25/customers/generateKeywordHistoricalMetrics">Google Keyword Planner, pulled 3 Dec 2026</a>). Core US terms carry historical average CPCs of $34 to $44 (<a target="_blank" rel="noopener" href="https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/">DataForSEO, pulled 3 Dec 2026</a>). On planning assumptions, a US Search sign-up will therefore cost several times Meta's Static100 sign-ups (about $10 to $18 each, with a handful of $49 trials and one $19 paid plan traced to Meta in its first week, per the owner's brief).</p>
+<p>The competition is loud but generic. Creatify spends an estimated $124,300 a month on US Search, and Zeely runs about 700 YouTube ads with a pitch close to Ad Radar's. Yet no rival proves "winning" with evidence, none speaks plainly to store owners, and nobody bids on the MagicFit name. The plan below therefore spends about $190 a day on Search and $125 a day on YouTube once measurement passes. It moves bidding only when conversion counts cross Google's thresholds. Before launch the owner has to decide which Google Ads account Ad Studio uses, what a paid customer may cost, and who builds the click-ID and qualified sign-up pipeline.</p>
+<nav class="toc"><strong>Contents</strong><ol><li><a href="#ten-rivals-spend-on-google-and-all-claim-winning-without-showing-proof">Ten rivals spend on Google, and all claim &quot;winning&quot; without showing proof</a></li><li><a href="#five-openings-the-field-leaves-uncovered">Five openings the field leaves uncovered</a></li><li><a href="#no-spend-until-a-qualified-sign-up-reaches-google">No spend until a qualified sign-up reaches Google</a></li><li><a href="#search-is-a-thin-expensive-pool-that-rewards-precision">Search is a thin, expensive pool that rewards precision</a></li><li><a href="#seven-landing-pages-carry-the-store-owner-filter">Seven landing pages carry the store-owner filter</a></li><li><a href="#youtube-runs-on-demand-gen-with-run-day-proof-on-screen">YouTube runs on Demand Gen, with run-day proof on screen</a></li><li><a href="#remarketing-follows-the-funnel-one-stage-per-audience">Remarketing follows the funnel, one stage per audience</a></li><li><a href="#judge-google-on-cost-per-paid-customer-with-meta-as-the-bar">Judge Google on cost per paid customer, with Meta as the bar</a></li><li><a href="#risks-open-questions-and-the-decisions-only-the-owner-can-make">Risks, open questions and the decisions only the owner can make</a></li><li><a href="#conclusion">Conclusion</a></li></ol><p class="meta">Data files: <a href="data/negative_keywords.csv">negatives</a> · <a href="data/en_us_uk_ca_keywords.csv">English keywords</a> · <a href="data/ad_group_summary_en.csv">ad groups</a> · <a href="data/local_keywords_by_group.csv">EU5 local keywords</a></p></nav><h2 id="ten-rivals-spend-on-google-and-all-claim-winning-without-showing-proof">Ten rivals spend on Google, and all claim "winning" without showing proof</h2>
+<p>The ten rivals that matter most were ranked on two things: fit with ecommerce store owners and evidence of Google spend. They are Creatify, AdCreative.ai, Zeely, Arcads, TopView, Atria, Predis.ai, Pippit (TikTok/CapCut), Omneky and MakeUGC. Higgsfield, Canva, Foreplay, Holo and Photoroom sit on a watch list (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=creatify.ai">competitor Search notes, SpyFu, 3 Dec 2026</a>). Ad Studio starts from zero. magicfit.pushowl.com resolves to pushowl.com, which shows $45 a month and 4 paid keywords, and none of 15 competitor domains checked holds a paid keyword containing "magicfit" (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=pushowl.com">SpyFu</a>). Spend figures below are SpyFu model estimates for the US in Nov 2026. They are good for ranking, not for budgeting. Live creative counts come from the Google Ads Transparency Center for 1 Oct to 3 Dec 2026 (<a target="_blank" rel="noopener" href="https://adstransparency.google.com/?region=US&amp;domain=zeely.ai">Transparency Center</a>).</p>
+<h3 id="how-the-top-10-buy-google-search">How the top 10 buy Google Search</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Competitor</th>
+<th>US Search spend and footprint</th>
+<th>Live US Search creatives</th>
+<th>How they sell on Search</th>
+<th>Entry offer and price</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Creatify</td>
+<td>$124,300/mo, 17,660 clicks, 18,230 keywords</td>
+<td>about 200</td>
+<td>Pitches volume (100 ads in minutes) and a no-card free trial; bids on 98 Arcads, 76 InVideo and 51 Canva keywords plus 66 "alternative" queries; dedicated compare-vs-Arcads and compare-vs-Synthesia pages</td>
+<td>Free plan with 10 watermarked credits; Standard $15/mo ($10 annual) (<a target="_blank" rel="noopener" href="https://creatify.ai/pricing">pricing</a>)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>AdCreative.ai</td>
+<td>$64,620/mo, 11,880 clicks, 7,098 keywords</td>
+<td>92</td>
+<td>10 free creatives, 7-day trial, 50% off and a $500 ad credit; better-than-Arcads conquest copy; sends rival-brand traffic to its homepage</td>
+<td>Starter $39/mo monthly or $20/mo billed quarterly or yearly (<a target="_blank" rel="noopener" href="https://www.adcreative.ai/">adcreative.ai</a>)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Zeely</td>
+<td>$30,370/mo, 6,551 clicks, 4,458 keywords</td>
+<td>about 400</td>
+<td>Product link to video ad in under 60 seconds; positions itself as the cheaper Arcads alternative; quiz funnels on /start/ggl pages; newest ads now target service businesses</td>
+<td>No free tier; Starter $29.95/mo; up to 70% off the first subscription (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=zeely.ai">SpyFu ad history</a>)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Arcads</td>
+<td>$9,280/mo, 807 clicks, 2,326 keywords</td>
+<td>38</td>
+<td>Claims to be the top AI UGC platform; better-than-Creatify conquest copy; the most-conquested brand in the set; homepage only</td>
+<td>Price not published; third parties report $110/mo and up (<a target="_blank" rel="noopener" href="https://www.eesel.ai/en/blog/arcads-ai-pricing">eesel.ai</a>)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>TopView</td>
+<td>$11,940/mo, 993 clicks, 3,068 keywords</td>
+<td>about 200</td>
+<td>Higgsfield-alternative copy (same models, better value); a 365-day unlimited plan; a $1 trial sitelink; product photography terms</td>
+<td>No free plan; Plus $36/mo annual (<a target="_blank" rel="noopener" href="https://www.topview.ai/pricing">pricing</a>)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Atria</td>
+<td>$16,590/mo, 1,829 clicks, 1,172 keywords</td>
+<td>22</td>
+<td>Winning Meta ads plus a G2 rating; owns ad-library and ad-spy terms with a dedicated Facebook ad examples page</td>
+<td>1,000 free credits, no card; Maker Starter $19/mo (<a target="_blank" rel="noopener" href="https://www.tryatria.com/pricing">pricing</a>)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Predis.ai</td>
+<td>$5,341/mo, 479 clicks, 626 keywords</td>
+<td>3</td>
+<td>Mostly auto-posting; better-than-Zeely conquest copy</td>
+<td>Core $19/mo; 3-day trial with card charged at the end (<a target="_blank" rel="noopener" href="https://predis.ai/pricing/">pricing</a>)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Pippit (TikTok)</td>
+<td>US $4,212/mo, but SpyFu estimates IT $90,120, FR $70,820 and ES $51,280 (low confidence outside the US)</td>
+<td>11</td>
+<td>Link or image to marketing video, free to start; localized ES and IT ads</td>
+<td>Free to start; paid pricing inconsistent across sources (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=pippit.ai">SpyFu</a>)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Omneky</td>
+<td>$34,970/mo, 23,400 clicks</td>
+<td>8</td>
+<td>Broad buying ("google ads" at 341K searches); demo-led enterprise sitelinks</td>
+<td>Prices not retrievable (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=omneky.com">SpyFu</a>)</td>
+</tr>
+<tr>
+<td>10</td>
+<td>MakeUGC</td>
+<td>$2,035/mo</td>
+<td>7</td>
+<td>Single-offer page selling a first AI ad for $1; /arcads comparison page</td>
+<td>$1 first ad, then Starter $59/mo (<a target="_blank" rel="noopener" href="https://www.makeugc.ai/trial-offer-1">offer page</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Everyone conquests everyone, and Arcads is the most-targeted name. Creatify, AdCreative, Zeely, TopView and MakeUGC all buy Arcads terms with better-than or alternative copy (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=creatify.ai">SpyFu ad history</a>). Only Creatify, Zeely, MakeUGC and Foreplay send that traffic to dedicated comparison pages. AdCreative, Arcads, TopView and Omneky send it to the homepage, which is the weaker and more common pattern. The core category keywords are crowded: "ai ads" has 127 advertisers, "ad maker" 75 and "ad generator" 76, so Ad Studio should expect the upper half of Keyword Planner's bid ranges on head terms. In DE, FR, IT and ES the realistic paid rivals narrow to Pippit, Creatify and AdCreative. Atria, Predis and MakeUGC barely bid outside the US, UK and CA (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=pippit.ai">SpyFu EU data</a>).</p>
+<h3 id="how-the-same-rivals-promote-on-youtube">How the same rivals promote on YouTube</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Competitor</th>
+<th>YouTube activity, Dec 2026</th>
+<th>Format and hook</th>
+<th>Close</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zeely</td>
+<td>About 700 video ads; the landing slug "ggl-demgen-launch" indicates Demand Gen; serves in 27 regions including all seven Ad Studio geos</td>
+<td>A 2:05 vertical UGC testimonial with 603,070 views; niche hooks for Amazon KDP authors and Etsy sellers; mechanism: scan the top-performing ads in your niche and rebuild them</td>
+<td>$1 per day, then a quiz for 70% off (<a target="_blank" rel="noopener" href="https://adstransparency.google.com/advertiser/AR12423095304843165697/creative/CR12568093598324621313">creative</a>; <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=T352mLr46VM">video</a>)</td>
+</tr>
+<tr>
+<td>Arcads (advertiser FRESHR)</td>
+<td>About 400 video ads; a batch of dozens went live on 4 Nov 2026</td>
+<td>1:47 16:9 creator plus screen demo riding AI news, with 621,250 views; hook variants coded in file names</td>
+<td>Comment-for-link mechanic (<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=2UW0LyI9yjM">video</a>)</td>
+</tr>
+<tr>
+<td>Creatify</td>
+<td>About 400 video ads including affiliates; 8:19 and 11:35 tutorials run as in-stream ads in US and CA</td>
+<td>Opens on the seller's pain, shows finished UGC outputs inside 10 s, then walks the workflow</td>
+<td>10 free credits a month; PDF lead magnet (<a target="_blank" rel="noopener" href="https://adstransparency.google.com/advertiser/AR04824503374521040897/creative/CR12856793740819300353">creative</a>)</td>
+</tr>
+<tr>
+<td>AdCreative.ai</td>
+<td>About 67 video ads; one evergreen creative ran about 18 months</td>
+<td>31 s offer-led voiceover for Black Friday in the EU</td>
+<td>50% off, double credits (<a target="_blank" rel="noopener" href="https://adstransparency.google.com/advertiser/AR13024509095581843457/creative/CR07666854766135214081">creative</a>)</td>
+</tr>
+<tr>
+<td>Atria</td>
+<td>21 ads; an 11 s creative live about 25 months in US and CA</td>
+<td>Creative analytics message</td>
+<td>Site visit (<a target="_blank" rel="noopener" href="https://adstransparency.google.com/advertiser/AR13440646758904365057/creative/CR01470862248309161985">creative</a>)</td>
+</tr>
+<tr>
+<td>Predis.ai</td>
+<td>10 ads; a Reels-generator creative ran Jun 2024 to Nov 2026</td>
+<td>Video and Reels generator</td>
+<td>Not analysed (<a target="_blank" rel="noopener" href="https://adstransparency.google.com/advertiser/AR04030392465843290113/creative/CR04362894969745178625">creative</a>)</td>
+</tr>
+<tr>
+<td>TopView, Pippit, Omneky, MakeUGC</td>
+<td>Not covered by the YouTube pull; TopView shows video-format creatives in Search</td>
+<td>Not analysed</td>
+<td>Not analysed</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ads with six- and seven-figure view counts share three moves: a niche or pain callout in the first 3 s, finished outputs shown before the workflow, and a free or tiny-price close. None opens on a logo (<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=H2dRAO3C7PY">YouTube competitor notes</a>). Two production models coexist. Zeely, Arcads, Holo and Explee test short presenter cuts in high-velocity batches, while Atria, AdCreative, Madgicx and Foreplay leave a few evergreen ads on for 18 to 25 months. Creator sponsorships are live too. Fulfillman's video is confirmed as sponsored by Creatify, Youri van Hofwegen's by Higgsfield, and Fraser Cottrell has run Arcads integrations (<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=xSOUa-L0pes">Fulfillman</a>; <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=hXvRwBx_LVI">Youri van Hofwegen</a>; <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=cvk-SxErSF8">Fraser Cottrell</a>). Higgsfield's roughly 700 YouTube ads come from affiliates rather than the brand (<a target="_blank" rel="noopener" href="https://adstransparency.google.com/?region=anywhere&amp;domain=higgsfield.ai">Transparency Center</a>). Zeely is the direct YouTube threat. It makes the same promise as Ad Radar (scan the top ads in your niche and rebuild them), at $1 a day, in every one of Ad Studio's geos.</p>
+<h2 id="five-openings-the-field-leaves-uncovered">Five openings the field leaves uncovered</h2>
+<p>The rivals converge on one pitch: "winning ads", speed, savings and volume, backed by user counts and a free or discounted entry. That convergence leaves five gaps Ad Studio can own (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=omneky.com">competitor Search notes</a>).</p>
+<ol>
+<li>Proof instead of promises. Omneky, Creatify, Atria, Foreplay and TopView all say "winning", but none cites evidence. Ad Radar finds ads in the user's niche that have run 60 to 300+ days and rebuilds them for the user's product (<a target="_blank" rel="noopener" href="https://ads.brevo.com">Brevo Ad Studio</a>). Run time is proof a rival cannot copy in a headline, and on YouTube it answers Zeely directly: show the real run-day counter of the source ad next to the rebuilt ad.</li>
+<li>Store-owner framing. Category copy speaks to marketers, agencies, teams and lately service businesses (Zeely's newest Google creatives target cleaning companies) (<a target="_blank" rel="noopener" href="https://adstransparency.google.com/advertiser/AR12423095304843165697/creative/CR13851052831320047617">Transparency creative</a>). "Your store", "your product page" and "your best sellers" are unclaimed. Under the standing rule, the platform's name stays out of all ad copy.</li>
+<li>An honest, counted free offer. "3 free ads" is cleaner than Predis's and Foreplay's card-gated trials, MakeUGC's and TopView's $1 trials, and Zeely's quiz-plus-discount funnel. Only Creatify and Atria offer free with no card, and Creatify's own comparison page contradicts itself on cards (<a target="_blank" rel="noopener" href="https://creatify.ai/landing/compare-vs-arcads?experience=focus">Creatify compare page</a>).</li>
+<li>Cheap switching moments. People searching a rival's pricing or reviews are mid-decision and cost little. "arcads ai pricing" (720 US searches, $2.43 low bid), "arcads pricing" (590, $3.18) and "zeely ai review" (5,400, $2.32) are the standouts. Review volume at Zeely's ratio often signals billing or cancellation frustration (<a target="_blank" rel="noopener" href="https://developers.google.com/google-ads/api/rest/reference/rest/v25/customers/generateKeywordHistoricalMetrics">Keyword Planner</a>).</li>
+<li>An undefended brand and a thinner EU field. "magicfit" draws 210 US and 720 UK searches at a $0.14 US low bid, and nobody conquests it. In EU5 the field is mainly Pippit, Creatify and AdCreative.</li>
+</ol>
+<p>Three fights are not worth having. The first is head terms that look big but are really other people's demand, such as "higgsfield" (201,000 US searches, farmed by affiliates). The second is the "facebook ad library" cluster (90,500), where searchers want Meta's free tool. The third is "ugc creator" (49,500), which is job seekers.</p>
+<h2 id="no-spend-until-a-qualified-sign-up-reaches-google">No spend until a qualified sign-up reaches Google</h2>
+<p>Ad Studio gives away 3 free ads, so a raw sign-up is cheap to generate and says little about intent. If raw sign-ups are the primary conversion, Google will buy more raw sign-ups (<a target="_blank" rel="noopener" href="https://www.lunio.ai/blog/ai-max-auto-upgrade-survival-guide">Lunio, quoting practitioners</a>). The fix is to bid on an event only a real store owner can complete, and to send trial and paid outcomes back with values. That needs five pieces live and tested before the first dollar is spent.</p>
+<h3 id="four-conversion-actions-one-primary">Four conversion actions, one primary</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Conversion action</th>
+<th>Definition</th>
+<th>Role in bidding</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ADS_signup</td>
+<td>Account created</td>
+<td>Secondary, observation only</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>ADS_qualified_signup</td>
+<td>Sign-up plus a first generation started on a product URL that resolves to a live store product page (not a marketplace listing, a competitor or a test URL); one per user; if volume is too low, fall back to sign-up plus generation started; tighten to generation completed once volume allows</td>
+<td>Primary from launch on Search and Demand Gen</td>
+<td>Stage value (see below)</td>
+</tr>
+<tr>
+<td>ADS_trial_start</td>
+<td>Trial created on Studio Mini or Studio</td>
+<td>Secondary with value until Phase 3, then part of the value ladder</td>
+<td>Stage value</td>
+</tr>
+<tr>
+<td>ADS_paid</td>
+<td>First paid invoice after the trial</td>
+<td>Secondary with value until Phase 3, then part of the value ladder</td>
+<td>Actual amount in USD, with restatements for refunds or early cancels</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only primary actions feed bidding, so one action per funnel stage keeps a single lead from counting several times (<a target="_blank" rel="noopener" href="https://www.slobodan-jelisavac.com/en/blog/offline-conversion-import-b2b">Slobodan Jelisavac</a>). Value each stage as the probability that it becomes paid, multiplied by the expected first-year gross profit per payer, using Ad Studio's own PostHog cohorts. The ratios between rungs teach the bidder more than the absolute numbers do (<a target="_blank" rel="noopener" href="https://twospouts.com/blog/saas-conversion-value-ladder-value-based-bidding">Two Spouts</a>). Here is illustrative arithmetic, not data: if 4% of qualified sign-ups pay and a payer is worth $250, a qualified sign-up is worth $10. If 35% of trial starts pay, a trial start is worth about $88. Because the trial lasts only 3 days, the paid signal arrives soon after the click, so trial and paid become usable bidding signals far earlier than in sales-led SaaS. The URL check doubles as a junk filter. Someone without a store cannot complete it, so Smart Bidding learns from store owners only. The same server-side check should flag duplicate accounts per store domain.</p>
+<h3 id="click-ids-must-survive-google-sign-in">Click IDs must survive Google sign-in</h3>
+<p>On landing, store gclid, gbraid, wbraid, the UTMs and the click timestamp in a first-party cookie and in localStorage before the OAuth redirect, then attach them to the user record in PostHog and Segment at sign-up. The round trip to accounts.google.com otherwise drops the URL parameters. Google sign-in also hands over a verified email for almost every user, which makes enhanced conversions for leads (hashed email sent with the click ID) unusually strong for Ad Studio. Google reports a median 10% more conversions from enhanced conversions for leads than from standard import (<a target="_blank" rel="noopener" href="https://www.slobodan-jelisavac.com/en/blog/offline-conversion-import-b2b">Slobodan Jelisavac</a>). Click conversions are accepted up to 90 days after the click, enhanced-conversion user data for 63 days, and value adjustments up to 55 days after the conversion.</p>
+<h3 id="upload-through-segment-with-data-manager-as-the-fallback">Upload through Segment, with Data Manager as the fallback</h3>
+<p>Since 15 Jun 2026 the Google Ads API refuses new adopters of offline conversion import and enhanced conversions for leads. Allowlisting is by developer token, and the Data Manager API is now Google's primary route (<a target="_blank" rel="noopener" href="https://developers.google.com/ads/blog/posts/2026/05/changes-to-offline-click-conversion">Google Ads Developer Blog</a>). Try the existing Segment Google Ads Conversions destination first. Its Upload Click Conversion action takes one click ID per event, an email (hashed at egress), the conversion action ID, timestamp, order ID, value, currency and both consent states, and it supports restatements (<a target="_blank" rel="noopener" href="https://www.twilio.com/docs/segment/connections/destinations/catalog/actions-google-enhanced-conversions">Segment docs</a>). Send a test conversion into the Ad Studio account. If it returns CUSTOMER_NOT_ALLOWLISTED_FOR_THIS_FEATURE, switch to the Google Ads Data Manager connector or the Data Manager API. Upload in frequent batches, every value in USD. Customer Match lists follow the same rule: new API integrations must use Data Manager since 1 Apr 2026 (<a target="_blank" rel="noopener" href="https://developers.google.com/ads/blog/posts/2026/03/changes-to-customer-match-support-in">Google Ads Developer Blog</a>).</p>
+<h3 id="consent-mode-v2-decides-what-eu5-can-measure">Consent mode v2 decides what EU5 can measure</h3>
+<p>For EEA users, Google requires consent signals for measurement and remarketing, and ad_user_data must be granted for enhanced conversions and tag-based conversion tracking (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/13695607?hl=en">Google Ads Help</a>). Segment rejects uploads marked DENIED (<a target="_blank" rel="noopener" href="https://www.twilio.com/docs/segment/connections/destinations/catalog/actions-google-enhanced-conversions">Segment docs</a>). Map the cookie banner's state into Segment's two consent fields. Upload DE, FR, IT and ES conversions only when consent is GRANTED, and treat the UK the same way until Google's UK position is confirmed. Expect lower observed conversion coverage in EU5, and judge those geos on modeled plus observed conversions rather than cutting them on observed CPA alone.</p>
+<h3 id="the-phase-0-gate-every-item-must-pass-before-spend">The Phase 0 gate: every item must pass before spend</h3>
+<ol>
+<li>A test click carrying a gclid, and one carrying a gbraid, survives Google sign-in on every landing URL and appears on the PostHog user record.</li>
+<li>ADS_signup, ADS_qualified_signup, ADS_trial_start and ADS_paid exist in the Ad Studio Google Ads account, with only ADS_qualified_signup set as primary.</li>
+<li>A test conversion for each action round-trips through Segment (or Data Manager) and shows in the Google Ads conversion diagnostics.</li>
+<li>The qualified sign-up event validates the product URL server-side and flags duplicate store domains.</li>
+<li>Consent mode v2 runs on ads.brevo.com and every landing page, and the consent states reach the upload.</li>
+<li>The Google tag with enhanced conversions fires on the site, and the remarketing audiences (R1 to R5 and the paid exclusion list below) and the lookalike seed are built, so they have populated by launch.</li>
+<li>A PostHog funnel by utm_source=google and click-ID presence reports sign-up, qualified sign-up, trial and paid, and the same definitions are applied to Meta so the two channels compare like for like.</li>
+<li>Auto-applied recommendations are off at account level.</li>
+</ol>
+<h2 id="search-is-a-thin-expensive-pool-that-rewards-precision">Search is a thin, expensive pool that rewards precision</h2>
+<p>The numbers frame every choice that follows. The ten Tier 1 ad groups hold 12,110 US, 2,490 UK and 2,170 CA searches a month. Two groups, AI Ad Generator and AI Video Ads, hold 54% of that (<a target="_blank" rel="noopener" href="https://developers.google.com/google-ads/api/rest/reference/rest/v25/customers/generateKeywordHistoricalMetrics">Keyword Planner</a>). Ecommerce modifiers barely exist in search behaviour. "ai ad generator for ecommerce" returns zero, and the whole product-and-store slice is about 590 US searches. The store-owner filter therefore has to come from theme selection, negatives, ad copy and the product-link step, not from keywords. Volume is also drifting down: "ai ad generator" fell from 2,900 searches in Mar 2026 to 1,600 in Oct 2026. Planning maths shows the stakes. Assume a 20% click-to-sign-up rate and that half of sign-ups qualify (both assumptions, not data). Then each qualified sign-up costs about ten times the CPC: roughly $95 on US core terms at the $9.45 low bid, $60 in the UK and CA, $40 to $45 on UGC and product-video terms, and $25 to $32 on competitor pricing and review terms. All-industry Google Search averages run at a 6.64% CTR, $5.42 CPC and 8.18% conversion rate (<a target="_blank" rel="noopener" href="https://localiq.com/blog/search-advertising-benchmarks/">LocaliQ 2026</a>), so this category is well above average on price.</p>
+<h3 id="six-campaigns-on-exact-and-phrase-match">Six campaigns on exact and phrase match</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Campaign</th>
+<th>Geos</th>
+<th>Ad groups</th>
+<th>Match types</th>
+<th>Monthly searches</th>
+<th>Launch status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1 Brand</td>
+<td>All seven</td>
+<td>brevo ad studio, ad studio brevo, magicfit, magicfit ai, "magicfit pushowl"</td>
+<td>Exact and phrase</td>
+<td>magicfit 210 US, 720 UK, 50 CA</td>
+<td>Phase 1</td>
+</tr>
+<tr>
+<td>S2 Core non-brand US</td>
+<td>US</td>
+<td>AI Ad Generator (EN01 plus EN02 statics); AI Video Ads (EN03); Facebook and Meta Ad Creatives (EN06 plus EN07); Store and Product Ads (EN04 plus EN05)</td>
+<td>Exact and phrase</td>
+<td>about 8,750</td>
+<td>Phase 1, capped CPC</td>
+</tr>
+<tr>
+<td>S3 Core non-brand UK and CA</td>
+<td>UK, CA</td>
+<td>Same four groups</td>
+<td>Exact and phrase</td>
+<td>about 1,660 UK, 1,550 CA</td>
+<td>Phase 1</td>
+</tr>
+<tr>
+<td>S4 UGC and Product Media</td>
+<td>US, UK, CA</td>
+<td>AI UGC Ads (EN09); AI Product Video and Photo (EN10)</td>
+<td>Exact and phrase</td>
+<td>2,910 US, 700 UK, 480 CA</td>
+<td>Phase 1</td>
+</tr>
+<tr>
+<td>S5 Competitors</td>
+<td>US, UK, CA</td>
+<td>Arcads; Zeely; Creatify; Predis; MakeUGC and TopView</td>
+<td>Exact on head terms, phrase on pricing, review, alternative and vs</td>
+<td>Modifier terms in the low thousands</td>
+<td>Phase 1</td>
+</tr>
+<tr>
+<td>S6 EU5 English</td>
+<td>DE, FR, IT, ES</td>
+<td>English Tier 1 groups plus competitor brand terms (arcads 1,000 to 3,600 per country, low bids $0.53 to $0.82)</td>
+<td>Exact and phrase</td>
+<td>Small</td>
+<td>Phase 1, small budget</td>
+</tr>
+<tr>
+<td>Phase 2 tests</td>
+<td>US, UK, CA</td>
+<td>EN11 Winning Ads and Ad Spy (1,550 US); EN15 Free AI Ad Maker (2,080); EN13 UGC Generic (3,450); EN14 Ecommerce and Meta Generic (5,960); EN12 Generic Ad Maker split into small groups (16,010); EN08 TikTok Ad Maker (450 US at a $15.14 low bid)</td>
+<td>Exact only, separate budget</td>
+<td>29,050 US in Tier 2</td>
+<td>Only after S2 to S5 reach Phase 2</td>
+</tr>
+</tbody>
+</table></div>
+<p>The structure follows the evidence on match types. Across 16,825 campaigns, exact match won on CTR, conversion rate and CPA under Target CPA. Low-data accounts should start on exact and add broad only when budget goes unspent (<a target="_blank" rel="noopener" href="https://adalysis.com/blog/the-complete-match-type-performance-study-the-best-match-types-by-bid-method/">Adalysis</a>). Phrase sits beside exact here because the junk pools around these words are enormous. Competitor ad groups are split one per rival so CPA and quality can be judged per rival, and AdCreative waits: its brand defends with 40+ live Search ads and high bids reach $116.57. Higgsfield and InVideo head terms stay out because third-party affiliates farm them (<a target="_blank" rel="noopener" href="https://adstransparency.google.com/">Transparency CSV</a>). Do not bid on bare "brevo", which is Brevo's CRM and email demand, or bare "pushowl", which is PushOwl app demand. Store-platform keywords such as "ads for shopify store" may stay as keywords, because trademark policy does not restrict keywords, but the platform name never appears in Ad Studio copy (<a target="_blank" rel="noopener" href="https://support.google.com/adspolicy/answer/6118?hl=en">Google trademark policy</a>). Local-language campaigns in DE, FR, IT and ES (3,970, 3,040, 1,740 and 1,850 searches, with bids 50 to 80% below the US) wait for an owner decision, because the product and landing pages are English only.</p>
+<h3 id="key-keywords-volumes-and-click-prices">Key keywords, volumes and click prices</h3>
+<p>Volumes and top-of-page bid ranges come from Keyword Planner (<a target="_blank" rel="noopener" href="https://developers.google.com/google-ads/api/rest/reference/rest/v25/customers/generateKeywordHistoricalMetrics">Google Ads API</a>). The historical average CPC comes from the same Keyword Planner data pulled via DataForSEO, where available (<a target="_blank" rel="noopener" href="https://docs.dataforseo.com/v3/keywords_data/google_ads/search_volume/live/">DataForSEO</a>). The low bid is the realistic floor for exact match. The historical CPC is the planning ceiling.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Keyword</th>
+<th>Ad group</th>
+<th>US searches</th>
+<th>US top-of-page bid</th>
+<th>US avg CPC</th>
+<th>UK</th>
+<th>CA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ai ad generator</td>
+<td>AI Ad Generator</td>
+<td>1,900</td>
+<td>$8.19 to $38.90</td>
+<td>$34.80</td>
+<td>260</td>
+<td>320</td>
+</tr>
+<tr>
+<td>ai ad maker</td>
+<td>AI Ad Generator</td>
+<td>880</td>
+<td>$9.40 to $40.87</td>
+<td>$37.87</td>
+<td>170</td>
+<td>140</td>
+</tr>
+<tr>
+<td>ai ad creator</td>
+<td>AI Ad Generator</td>
+<td>480</td>
+<td>$9.88 to $45.08</td>
+<td>$39.12</td>
+<td>70</td>
+<td>70</td>
+</tr>
+<tr>
+<td>ai ads generator</td>
+<td>AI Ad Generator</td>
+<td>390</td>
+<td>$11.28 to $48.72</td>
+<td>n/a</td>
+<td>70</td>
+<td>70</td>
+</tr>
+<tr>
+<td>best ai ad generator</td>
+<td>AI Ad Generator</td>
+<td>260</td>
+<td>$9.93 to $42.72</td>
+<td>n/a</td>
+<td>30</td>
+<td>30</td>
+</tr>
+<tr>
+<td>ai ad creative</td>
+<td>AI Ad Generator</td>
+<td>170</td>
+<td>$7.06 to $32.79</td>
+<td>$19.77</td>
+<td>30</td>
+<td>20</td>
+</tr>
+<tr>
+<td>ai commercial generator</td>
+<td>AI Video Ads</td>
+<td>590</td>
+<td>$7.10 to $30.29</td>
+<td>n/a</td>
+<td>10</td>
+<td>50</td>
+</tr>
+<tr>
+<td>ai video ad generator</td>
+<td>AI Video Ads</td>
+<td>390</td>
+<td>$8.86 to $43.80</td>
+<td>$42.95</td>
+<td>50</td>
+<td>40</td>
+</tr>
+<tr>
+<td>ai video ads</td>
+<td>AI Video Ads</td>
+<td>320</td>
+<td>$7.00 to $35.89</td>
+<td>n/a</td>
+<td>50</td>
+<td>40</td>
+</tr>
+<tr>
+<td>ai facebook ads</td>
+<td>Facebook and Meta Creatives</td>
+<td>210</td>
+<td>$7.84 to $43.71</td>
+<td>n/a</td>
+<td>50</td>
+<td>20</td>
+</tr>
+<tr>
+<td>facebook ad generator</td>
+<td>Facebook and Meta Creatives</td>
+<td>170</td>
+<td>$7.08 to $46.58</td>
+<td>$38.73</td>
+<td>50</td>
+<td>20</td>
+</tr>
+<tr>
+<td>facebook ad creatives</td>
+<td>Facebook and Meta Creatives</td>
+<td>170</td>
+<td>$9.00 to $24.03</td>
+<td>n/a</td>
+<td>50</td>
+<td>30</td>
+</tr>
+<tr>
+<td>meta ads ai</td>
+<td>Facebook and Meta Creatives</td>
+<td>140</td>
+<td>$9.91 to $36.41</td>
+<td>n/a</td>
+<td>30</td>
+<td>20</td>
+</tr>
+<tr>
+<td>ai product ads</td>
+<td>Store and Product Ads</td>
+<td>70</td>
+<td>$7.49 to $37.21</td>
+<td>n/a</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>dropshipping video ads</td>
+<td>Store and Product Ads</td>
+<td>70</td>
+<td>$4.22 to $27.21</td>
+<td>n/a</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>ads for shopify store (keyword only)</td>
+<td>Store and Product Ads</td>
+<td>30</td>
+<td>$17.02 to $120.29</td>
+<td>n/a</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>ai ugc video generator</td>
+<td>AI UGC Ads</td>
+<td>390</td>
+<td>$4.20 to $26.91</td>
+<td>$18.96</td>
+<td>90</td>
+<td>70</td>
+</tr>
+<tr>
+<td>ai ugc ads</td>
+<td>AI UGC Ads</td>
+<td>260</td>
+<td>$4.77 to $51.03</td>
+<td>n/a</td>
+<td>40</td>
+<td>40</td>
+</tr>
+<tr>
+<td>ai ugc video</td>
+<td>AI UGC Ads</td>
+<td>170</td>
+<td>$3.63 to $24.54</td>
+<td>n/a</td>
+<td>40</td>
+<td>20</td>
+</tr>
+<tr>
+<td>ai product photography</td>
+<td>Product Video and Photo</td>
+<td>390</td>
+<td>$3.12 to $21.35</td>
+<td>n/a</td>
+<td>90</td>
+<td>50</td>
+</tr>
+<tr>
+<td>ai product video generator</td>
+<td>Product Video and Photo</td>
+<td>260</td>
+<td>$4.00 to $21.73</td>
+<td>n/a</td>
+<td>70</td>
+<td>30</td>
+</tr>
+<tr>
+<td>ai product video</td>
+<td>Product Video and Photo</td>
+<td>210</td>
+<td>$4.00 to $16.52</td>
+<td>$18.74</td>
+<td>50</td>
+<td>20</td>
+</tr>
+<tr>
+<td>ai product image generator</td>
+<td>Product Video and Photo</td>
+<td>210</td>
+<td>$4.36 to $20.19</td>
+<td>n/a</td>
+<td>70</td>
+<td>20</td>
+</tr>
+<tr>
+<td>arcads ai pricing</td>
+<td>Competitor: Arcads</td>
+<td>720</td>
+<td>$2.43 to $13.72</td>
+<td>n/a</td>
+<td>210</td>
+<td>140</td>
+</tr>
+<tr>
+<td>arcads pricing</td>
+<td>Competitor: Arcads</td>
+<td>590</td>
+<td>$3.18 to $31.61</td>
+<td>n/a</td>
+<td>210</td>
+<td>170</td>
+</tr>
+<tr>
+<td>arcads (exact)</td>
+<td>Competitor: Arcads</td>
+<td>9,900</td>
+<td>$1.55 to $13.91</td>
+<td>$6.30</td>
+<td>2,900</td>
+<td>1,900</td>
+</tr>
+<tr>
+<td>zeely ai review</td>
+<td>Competitor: Zeely</td>
+<td>5,400</td>
+<td>$2.32 to $14.28</td>
+<td>n/a</td>
+<td>1,600</td>
+<td>1,000</td>
+</tr>
+<tr>
+<td>zeely pricing</td>
+<td>Competitor: Zeely</td>
+<td>320</td>
+<td>$2.02 to $14.53</td>
+<td>n/a</td>
+<td>50</td>
+<td>30</td>
+</tr>
+<tr>
+<td>creatify pricing</td>
+<td>Competitor: Creatify</td>
+<td>140</td>
+<td>$4.00 to $24.14</td>
+<td>n/a</td>
+<td>20</td>
+<td>20</td>
+</tr>
+<tr>
+<td>predis ai review</td>
+<td>Competitor: Predis</td>
+<td>260</td>
+<td>$2.91 to $25.63</td>
+<td>n/a</td>
+<td>70</td>
+<td>40</td>
+</tr>
+<tr>
+<td>magicfit</td>
+<td>Brand</td>
+<td>210</td>
+<td>$0.14 to $2.77</td>
+<td>n/a</td>
+<td>720</td>
+<td>50</td>
+</tr>
+<tr>
+<td>brevo ad studio</td>
+<td>Brand</td>
+<td>0 (new name)</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two readings matter. First, the UGC and product-media groups cost about half as much per click as the ad-maker head terms and sit close to Ad Studio's actual outputs, which makes them the cheapest place to learn Google's qualified sign-up rate. Second, the UK "magicfit" figure (720) is larger than the US figure. It probably includes unrelated "magic fit" products, so read the brand campaign's search terms before trusting its conversion data.</p>
+<h3 id="negatives-533-terms-in-15-lists-keep-out-pools-far-larger-than-the-target">Negatives: 533 terms in 15 lists keep out pools far larger than the target</h3>
+<p>The junk pools beside this category dwarf it. "capcut" draws 1,000,000 US searches a month, "ai image generator" 823,000, "meta business suite" 246,000, "ai video generator" 246,000, "meta ads manager" 90,500 and "ugc creator" 49,500. In France, "ugc" (301,000) means a cinema chain (<a target="_blank" rel="noopener" href="https://developers.google.com/google-ads/api/rest/reference/rest/v25/customers/generateKeywordHistoricalMetrics">negative probe volumes, Keyword Planner</a>). The research produced 533 phrase-match negatives in 15 shared lists, and a conflict check found none that blocks a Tier 1 keyword.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>List</th>
+<th>What it blocks (examples)</th>
+<th>Apply to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NEG01 Free and pirated</td>
+<td>free, no sign up, no watermark, crack, apk, open source, kostenlos, gratuit, gratis</td>
+<td>All non-brand except the EN15 free test</td>
+</tr>
+<tr>
+<td>NEG02 Templates and print</td>
+<td>template, psd, flyer, poster, logo, banner maker, canva, photoshop, vorlage</td>
+<td>All non-brand ("print" alone left out so print-on-demand sellers get through)</td>
+</tr>
+<tr>
+<td>NEG03 Jobs and careers</td>
+<td>jobs, hiring, salary, side hustle, freelance, ugc creator, portfolio, emploi</td>
+<td>All campaigns</td>
+</tr>
+<tr>
+<td>NEG04 Courses and education</td>
+<td>course, tutorial, certification, school project, homework, udemy</td>
+<td>All non-brand</td>
+</tr>
+<tr>
+<td>NEG05 How-to and definitions</td>
+<td>how to, what is, meaning, examples, reddit, sizes, beispiele</td>
+<td>All non-brand</td>
+</tr>
+<tr>
+<td>NEG06 Creator editing software</td>
+<td>youtube channel, video editor, capcut, thumbnail, faceless, voice generator, lip sync</td>
+<td>All non-brand</td>
+</tr>
+<tr>
+<td>NEG07 AI art and fun</td>
+<td>ai art, face swap, headshot, midjourney, sora, veo, kling, remove background</td>
+<td>All non-brand (drop "image to video" from EN10 if its landing page sells image-to-video)</td>
+</tr>
+<tr>
+<td>NEG08 Agencies and services</td>
+<td>agency, near me, services, consultant, done for you, agentur</td>
+<td>All non-brand</td>
+</tr>
+<tr>
+<td>NEG09 Brand safety</td>
+<td>adult terms, casino, crypto, political, fake ad, scam</td>
+<td>All campaigns</td>
+</tr>
+<tr>
+<td>NEG10 Other ad platforms and types</td>
+<td>google ads, ppc, amazon ads, etsy ads, display ads, real estate, b2b, saas, craigslist, job ad</td>
+<td>All non-brand</td>
+</tr>
+<tr>
+<td>NEG11 Ad accounts and navigation</td>
+<td>ads manager, login, disabled, banned, appeal, ad library, creative center, werbebibliothek</td>
+<td>All non-brand</td>
+</tr>
+<tr>
+<td>NEG12 Ad blocking and consumers</td>
+<td>ad blocker, remove ads, funny commercials, commercial song</td>
+<td>All campaigns</td>
+</tr>
+<tr>
+<td>NEG13 UGC ambiguity</td>
+<td>FR only: cinema, ciné, séance, carte ugc; all markets: ugc rates, ugc jobs</td>
+<td>All UGC groups</td>
+</tr>
+<tr>
+<td>NEG14 Own brand</td>
+<td>brevo ad studio, ad studio brevo, magicfit, brevo, pushowl</td>
+<td>All non-brand and competitor campaigns</td>
+</tr>
+<tr>
+<td>NEG15 Competitor names</td>
+<td>arcads, creatify, adcreative, zeely, predis, higgsfield, canva, heygen and 26 more</td>
+<td>All non-competitor campaigns</td>
+</tr>
+</tbody>
+</table></div>
+<p>Routing negatives keep each query in its most specific group. Add "shopify", "woocommerce" and "etsy" as negatives in every non-brand group except Store and Product Ads. Add video, ugc, facebook, meta, tiktok and product inside AI Ad Generator. Add every Tier 1 keyword as an exact negative in the Phase 2 test groups. The competitor campaign also blocks login, sign in, account, cancel, refund, support, careers and jobs, which keeps rivals' existing customers and job seekers out. Read the search terms report after every $100 to $200 of spend per campaign and add negatives in batches. The full lists are in <a href="data/negative_keywords.csv">negative_keywords.csv</a>; every English keyword with its data is in <a href="data/en_us_uk_ca_keywords.csv">en_us_uk_ca_keywords.csv</a>.</p>
+<h3 id="settings-to-switch-off-before-the-first-click">Settings to switch off before the first click</h3>
+<ol>
+<li>Search Partners: off. One AI Max campaign with about 500,000 monthly partner impressions converted at 0.07% against 3.04% on Google Search (<a target="_blank" rel="noopener" href="https://www.lunio.ai/blog/ai-max-auto-upgrade-survival-guide">Lunio, citing Smarter Ecommerce</a>).</li>
+<li>Display Network and Display expansion: off.</li>
+<li>AI Max for Search: off. If a new campaign defaults to on, turn off search term matching and final URL expansion. In one account, AI Max pushed competitor brand terms to 69% of search impressions. One lead-gen test saw 41% more form fills but a 76% higher cost per qualified lead (<a target="_blank" rel="noopener" href="https://news.designrush.com/google-ai-max-search-ads-budget-oversight">DesignRush</a>; <a target="_blank" rel="noopener" href="https://www.lunio.ai/blog/ai-max-auto-upgrade-survival-guide">Lunio</a>).</li>
+<li>Final URL expansion: off, so every click lands on a message-matched page that captures the click ID.</li>
+<li>Automatically created assets and text customization: off. If text customization is ever enabled, set text-guideline term exclusions for "Shopify", every competitor name and "free forever" (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/16489313?hl=en">Google Ads Help</a>).</li>
+<li>Auto-applied recommendations: off, especially "add broad match", "upgrade to AI Max" and "expand to Search Partners".</li>
+<li>Location: include US, CA, UK, DE, FR, IT and ES with "Presence" only, not the default "Presence or interest". Exclude India and every other country (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/1722038">Google Ads Help</a>).</li>
+<li>Language: campaign language targeting no longer affects Search, and ads match on the language of the ad (<a target="_blank" rel="noopener" href="https://developers.google.com/ads/blog/posts/2026/08/google-ads-language-targeting-changes">Google Ads Developer Blog</a>). Keep all ads in English.</li>
+<li>Performance Max: do not launch. It cannot be pinned to Search or YouTube, it blends branded and low-intent inventory, and B2B SaaS data shows its cheap $25 cost per lead comes from exactly that blend (<a target="_blank" rel="noopener" href="https://piperocket.digital/research/google-ads-benchmarks/">PipeRocket</a>).</li>
+<li>Device and schedule bid adjustments: none at launch. Audiences: observation only, with paying Ad Studio users excluded from non-brand and competitor campaigns.</li>
+</ol>
+<h3 id="bidding-moves-on-conversion-counts-not-dates">Bidding moves on conversion counts, not dates</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Entry threshold</th>
+<th>Bid strategy</th>
+<th>What else changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 Measurement</td>
+<td>Gate checklist above</td>
+<td>No spend</td>
+<td>Build audiences and lists</td>
+</tr>
+<tr>
+<td>1a Learn</td>
+<td>Gate passed</td>
+<td>Max Clicks with a max CPC cap at the low top-of-page bid (US core $10, UK and CA core $6.50, UGC and product $4.50 US and $3 UK and CA, competitor $4, brand $1)</td>
+<td>Negatives after each $100 to $200 of spend</td>
+</tr>
+<tr>
+<td>1b Convert</td>
+<td>10 qualified sign-ups in a rolling 30 days in that campaign</td>
+<td>Maximize Conversions on ADS_qualified_signup</td>
+<td>Kill rules start applying per ad group</td>
+</tr>
+<tr>
+<td>2 Target</td>
+<td>30 qualified sign-ups in a rolling 30 days</td>
+<td>Target CPA set at the trailing actual CPA, not looser, because since 17 Aug 2026 campaigns drift toward the target set (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/17061251">Google Ads Help</a>)</td>
+<td>Phase 2 test groups may open; enrol in journey-aware bidding if the beta is offered (<a target="_blank" rel="noopener" href="https://blog.google/products/ads-commerce/bidding-budgeting-google-marketing-live-2026/">Google</a>)</td>
+</tr>
+<tr>
+<td>3 Value</td>
+<td>15 or more value-bearing conversions (trial plus paid) in a rolling 30 days, and stage values reported for Google's minimum window</td>
+<td>Value ladder becomes primary; Maximize Conversion Value, then Target ROAS (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/6268637?hl=en">Google Ads Help</a>)</td>
+<td>Judge on cost per paid customer</td>
+</tr>
+<tr>
+<td>Expansion</td>
+<td>Phase 2 stable over 30 more conversions</td>
+<td>Broad match on the top 3 to 5 converting exact keywords, then AI Max search term matching, each as a 50/50 experiment</td>
+<td>Keep only if cost per trial start is no worse</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Phase 1a to 1b and 1b to 2 thresholds follow Adalysis's practitioner guidance (Maximize Conversions above 10 conversions a month, Target CPA above 30) (<a target="_blank" rel="noopener" href="https://adalysis.com/blog/the-complete-match-type-performance-study-the-best-match-types-by-bid-method/">Adalysis</a>). The brand campaign stays on Max Clicks with a low cap or on Target Impression Share. Its growth is capped by brand demand, which Meta and YouTube create.</p>
+<h3 id="starting-budgets-sized-to-reach-the-first-threshold">Starting budgets sized to reach the first threshold</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Campaign</th>
+<th>Daily budget</th>
+<th>Planning cost per qualified sign-up</th>
+<th>Expected qualified sign-ups per 30 days (planning)</th>
+<th>First threshold it can reach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1 Brand</td>
+<td>$10</td>
+<td>n/a</td>
+<td>Brand only</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>S2 Core US</td>
+<td>$50</td>
+<td>about $95</td>
+<td>about 16</td>
+<td>Phase 1b</td>
+</tr>
+<tr>
+<td>S3 Core UK and CA</td>
+<td>$30</td>
+<td>about $60</td>
+<td>about 15</td>
+<td>Phase 1b</td>
+</tr>
+<tr>
+<td>S4 UGC and Product Media</td>
+<td>$40</td>
+<td>about $42</td>
+<td>about 28</td>
+<td>Phase 1b, near Phase 2</td>
+</tr>
+<tr>
+<td>S5 Competitors</td>
+<td>$40</td>
+<td>about $30</td>
+<td>about 40</td>
+<td>Phase 2, if competitor traffic qualifies at the planning rate</td>
+</tr>
+<tr>
+<td>S6 EU5 English</td>
+<td>$20</td>
+<td>about $40 (no EU5 bid data for English terms; competitor brand bids are low)</td>
+<td>small and consent-limited</td>
+<td>Phase 1b at best</td>
+</tr>
+<tr>
+<td>Search total</td>
+<td>$190</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Each planning cost is ten times the low top-of-page bid, from the 20% sign-up and 50% qualified assumptions. Replace the assumptions with real rates once each campaign has 30 Google sign-ups. The budgets follow one rule: fund only as many campaigns as can each reach the Smart Bidding thresholds. The lean alternative runs S1, S3, S4 and S5 ($120 a day) and adds S2 once Search as a whole has produced 30 qualified sign-ups. By then the qualified-to-trial rate of Google traffic is known, and that rate decides whether a $95 US qualified sign-up can ever pay back.</p>
+<h3 id="draft-responsive-search-ads">Draft responsive search ads</h3>
+<p>Rules applied: every headline is 30 characters or fewer and every description 90 or fewer. The brand appears as "Brevo Ad Studio", the CTA is "Start for free", the offer is "3 free ads", the platform name never appears, and the copy contains no results, ratings or user counts. Google recommends two RSAs per ad group, keywords in headlines, prices that match the site, a logo and business name, and no pinning outside special cases (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/6167122?hl=en">Google Ads Help</a>). Pin nothing except "Brevo Ad Studio" in position 1 of the brand ad. Build the second RSA in each group from the same pool with the descriptions in a different order and four headlines swapped. Ad Strength is not a performance target: Optmyzr found it does not correlate with results (<a target="_blank" rel="noopener" href="https://www.optmyzr.com/blog/google-rsa-performance-study/">Optmyzr</a>).</p>
+<h4 id="ai-ad-generator-s2-and-s3">AI Ad Generator (S2 and S3)</h4>
+<p>Headlines:
+1. AI ad generator for stores
+2. Brevo Ad Studio
+3. Start for free
+4. Get 3 free ads to start
+5. Paste a product link, get ads
+6. Built from long-running ads
+7. Find long-running niche ads
+8. Statics, video and UGC-style
+9. Plans from $19/month
+10. AI ad maker for online stores
+11. Your product, proven angles
+12. Made for ecommerce stores
+13. 3-day trial on paid plans
+14. No design skills needed
+15. Ads for your best sellers</p>
+<p>Descriptions:
+1. Paste your product link. Brevo Ad Studio rebuilds ads already running in your niche.
+2. Get 3 free ads: statics, video and UGC-style ads made for your product. Start for free.
+3. Ad Radar finds ads that have run for months in your niche, then rebuilds them for you.
+4. Plans from $19/month after your 3 free ads. 3-day trial on paid plans.</p>
+<h4 id="ai-video-ads-s2-and-s3">AI Video Ads (S2 and S3)</h4>
+<p>Headlines: AI video ad generator; Brevo Ad Studio; Start for free; Get 3 free ads to start; Product link to video ad; Video ads for your products; UGC-style and product videos; Built from long-running ads; Plans from $19/month; AI commercial maker for stores; Made for online stores; Video, statics and photos.</p>
+<p>Descriptions:
+1. Turn a product link into video ads based on ads running for months in your niche.
+2. Brevo Ad Studio makes video, UGC-style and static ads from one link. Get 3 free ads.
+3. Made for online stores. Plans from $19/month, 3-day trial on paid plans. Start for free.</p>
+<h4 id="ai-ugc-ads-s4">AI UGC Ads (S4)</h4>
+<p>Headlines: AI UGC ads for your products; Brevo Ad Studio; Start for free; Get 3 free ads to start; UGC-style video ads, no shoot; Paste a product link, get UGC; UGC-style ads for your store; Built from long-running ads; Plans from $19/month; Video, statics and photos too; No creators to brief.</p>
+<p>Descriptions:
+1. Brevo Ad Studio turns your product link into UGC-style video ads. Get 3 free ads.
+2. Angles come from ads already running for months in your niche. Start for free.
+3. No creators to brief or products to ship. Plans from $19/month after 3 free ads.</p>
+<h4 id="ai-product-video-and-photo-s4">AI Product Video and Photo (S4)</h4>
+<p>Headlines: AI product video generator; AI product photos and video; Brevo Ad Studio; Start for free; Get 3 free ads to start; From one product link; Ad-ready product visuals; Plans from $19/month; Made for online stores; Photos, video and ads.</p>
+<p>Descriptions:
+1. Paste a product link and get product photos, video and ready-to-run ads. Start for free.
+2. Brevo Ad Studio builds ads from angles already running in your niche. Get 3 free ads.</p>
+<h4 id="store-and-product-ads-s2-and-s3">Store and Product Ads (S2 and S3)</h4>
+<p>Headlines: Ads for your online store; AI ads for ecommerce stores; Brevo Ad Studio; Start for free; Get 3 free ads to start; Paste your product page link; Ads for your best sellers; Built from long-running ads; Statics, video and UGC-style; Plans from $19/month; Made for store owners.</p>
+<p>Descriptions:
+1. Brevo Ad Studio reads your product page and builds ads from angles already working.
+2. Find ads running for months in your niche, rebuilt for your product. Get 3 free ads.
+3. Made for store owners, not agencies. Plans from $19/month. Start for free.</p>
+<h4 id="competitor-alternative-s5-no-rival-names-in-ad-text">Competitor alternative (S5, no rival names in ad text)</h4>
+<p>Headlines: Looking for an alternative?; Brevo Ad Studio; Start for free; Get 3 free ads to start; Built for online stores; Plans from $19/month; Compare before you pay; Start from long-running ads; Statics, video and UGC-style; Paste a product link, get ads; 3-day trial on paid plans.</p>
+<p>Descriptions:
+1. Brevo Ad Studio rebuilds ads already running in your niche for your product.
+2. Get 3 free ads before you pick a plan. Plans from $19/month. Start for free.
+3. See price, formats and free plan side by side before you switch.</p>
+<p>Google restricts a direct competitor's trademark in ad text after a complaint, not in keywords or on landing pages (<a target="_blank" rel="noopener" href="https://support.google.com/adspolicy/answer/6118?hl=en">Google trademark policy</a>), so rival names live only in keywords and on the comparison pages.</p>
+<h4 id="brand-s1">Brand (S1)</h4>
+<p>Headlines: Brevo Ad Studio (pinned 1); Formerly MagicFit by PushOwl; Start for free; Get 3 free ads to start; Official site; AI ads for online stores; Plans from $19/month.</p>
+<p>Descriptions:
+1. MagicFit is now Brevo Ad Studio. Paste a product link and get 3 free ads.
+2. Statics, video and UGC-style ads built from ads already running in your niche.</p>
+<h4 id="assets-for-every-campaign">Assets for every campaign</h4>
+<ol>
+<li>Sitelinks: UGC video ads, Product video and photos, Pricing, Examples.</li>
+<li>Callouts: 3 free ads; Plans from $19/month; 3-day trial on paid plans; Statics, video, UGC-style.</li>
+<li>Structured snippet, Types: Static ads, Video ads, UGC-style ads, Product photos.</li>
+<li>Price assets: Free (3 free ads), Studio Mini $19/month, Studio $49/month.</li>
+<li>Four or more image assets showing real generated ads, plus the logo and the business name "Brevo Ad Studio". Google reports that a logo and business name lift conversions by an average of 8% (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/6167122?hl=en">Google Ads Help</a>).</li>
+</ol>
+<p>Putting the price in the ad is the cheapest junk filter available. People who want a tool that is free forever self-select out before they click.</p>
+<h2 id="seven-landing-pages-carry-the-store-owner-filter">Seven landing pages carry the store-owner filter</h2>
+<p>Most rivals send Google traffic to their homepage. The ones with dedicated comparison and offer pages (Creatify, Zeely, MakeUGC, Foreplay) follow the stronger pattern (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=makeugc.ai">competitor notes</a>). Ad Studio needs seven English pages, each opening on the product-link input.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Traffic</th>
+<th>Above the fold</th>
+<th>Must also show</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>/ai-ad-maker</td>
+<td>AI Ad Generator, Facebook and Meta Creatives</td>
+<td>"AI ad maker for online stores", product-link input, Google sign-in, "3 free ads", Start for free</td>
+<td>Three real before-and-after rebuilds from Ad Radar with their real run-day counts; pricing ($19 and $49); FAQ</td>
+</tr>
+<tr>
+<td>/ai-video-ads</td>
+<td>AI Video Ads</td>
+<td>"Video ads from your product link", input</td>
+<td>Real video outputs; pricing</td>
+</tr>
+<tr>
+<td>/ugc-video-ads</td>
+<td>AI UGC Ads</td>
+<td>"UGC-style video ads from a product link", input</td>
+<td>Real UGC-style samples; no creators to brief</td>
+</tr>
+<tr>
+<td>/product-video-photo</td>
+<td>AI Product Video and Photo</td>
+<td>"Product photos and video from one link", input</td>
+<td>Real product photos and video</td>
+</tr>
+<tr>
+<td>/for-online-stores</td>
+<td>Store and Product Ads, dropshipping terms</td>
+<td>"Ads for your store's best sellers", input</td>
+<td>Generic store language; platform logos only if Brevo's brand team approves</td>
+</tr>
+<tr>
+<td>/alternatives/[rival] for Arcads, Zeely, Creatify and Predis</td>
+<td>Competitor ad groups</td>
+<td>"Looking at [rival]? Compare first", input</td>
+<td>Honest table of price, output types, ecommerce focus and free plan, with each rival's price verified and dated before publishing</td>
+</tr>
+<tr>
+<td>/start</td>
+<td>YouTube and Demand Gen clicks</td>
+<td>The opening frame of the video that sent the click, input</td>
+<td>Same proof block; R2 remarketing deep-links into the app instead</td>
+</tr>
+</tbody>
+</table></div>
+<p>Shared requirements:
+1. Capture the click IDs before the Google sign-in redirect (Phase 0).
+2. Show "3 free ads", the $19 and $49 plans and the 3-day trial on paid plans, so the page pre-qualifies before sign-up.
+3. Use English and USD only, with no platform name in any headline that also runs as ad copy.
+4. Keep a compact, centered funnel with proof and pricing intact.
+5. Use no invented statistics, reviews or logos. Proof is real Ad Radar output only.
+6. Keep final URL expansion off so these pages stay the only destinations.</p>
+<p>A /winning-ads page for the Phase 2 Winning Ads and Ad Spy test should lead with Ad Radar's list sorted by days running. That is the one place where the 26,600 to 90,500 monthly "facebook ad library" searchers (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=foreplay.co">SpyFu</a>; <a target="_blank" rel="noopener" href="https://developers.google.com/google-ads/api/rest/reference/rest/v25/customers/generateKeywordHistoricalMetrics">Keyword Planner</a>) could ever be worth a test, and only through narrower exact terms such as "ad spy" and "winning ads".</p>
+<h2 id="youtube-runs-on-demand-gen-with-run-day-proof-on-screen">YouTube runs on Demand Gen, with run-day proof on screen</h2>
+<h3 id="campaign-type-and-channels">Campaign type and channels</h3>
+<p>Demand Gen is now the only YouTube campaign type built to optimise for conversions. Video action campaigns were upgraded to it or deleted by April 2026 (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/15110871?hl=en">Google Ads Help</a>). Standalone Display is being folded into it (<a target="_blank" rel="noopener" href="https://ppc.land/googles-display-ads-are-dead-here-is-what-replaces-them-in-2026/">PPC Land</a>). Use Demand Gen for prospecting and remarketing, with channel controls set at ad group level (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/15973205?hl=en">Google Ads Help</a>). Prospecting runs on YouTube in-stream and in-feed, with Shorts in its own ad group, and Display, Discover and Gmail stay off until quality is proven. This deliberately departs from Google's "all channels" default, because the goal is audience purity, and Display carries app inventory. Remaining Video campaigns are reach and awareness products. Use one only if remarketing frequency needs a hard cap, since Demand Gen has no frequency capping (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/6034106?hl=en">Google Ads Help</a>). Skip Performance Max, which cannot be restricted to YouTube.</p>
+<h3 id="the-first-six-videos">The first six videos</h3>
+<p>Google's guidance and the internal PushOwl teardown agree. Go vertical first, put a person on screen, make the product the ad, brand early in audio and on screen, and close with a spoken and written CTA. On Shorts, lead with connection. Supply three aspect ratios per concept, and feed creative variety, which Google reports lifts Demand Gen conversions by over 23% (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/14783551">Google ABCDs</a>; <a target="_blank" rel="noopener" href="https://business.google.com/us/accelerate/announcements/demand-gen-creative-best-practices/">Google Demand Gen best practices</a>). Shorts plays only the first 60 s, and action ads work best at 10 to 30 s (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/16041697">Google Shorts guidance</a>). PushOwl's own Demand Gen data points the same way. 9:16 creator videos held 17.9 to 41.0% view rates, against 6.3 to 7.0% for 16:9 brand films that absorbed 77% of a $7,968 spend, and the best performer was a 31 s 9:16 pain video at 41.0% (<a target="_blank" rel="noopener" href="https://farooqchisty-hub.github.io/ad-intel-agent/pushowl-yt-teardown/">PushOwl YouTube teardown</a>).</p>
+<p>Production rules for every concept:
+1. Say "Brevo Ad Studio" in the first 5 s.
+2. Close on "Start for free", spoken and on screen, with the "3 free ads" offer.
+3. Hold a pace of about 3 words per second.
+4. Keep the presenter on screen for about 70% of the runtime, with real screen recordings as overlays or splits.
+5. Run peppy music under a voice-forward mix.
+6. Use USD only.
+7. Never name or show the hosted-store platform, including in screen recordings.
+8. Take every run-day count and every output from real Ad Radar results, shown as [N] below until filled.
+9. Apply Google's AI disclosure label where AI presenters or AI scenes are used. It is required in markets including the EU, California and New York.
+10. Deliver each concept as a 9:16 master at 20 to 30 s, a 9:16 cutdown at 15 s, a 16:9 cut at 30 to 45 s and a 1:1 cut at 15 to 30 s.
+11. Produce one film at a time, in the priority order below, each approved before the next. The prospecting campaign launches once three concepts are approved in all three ratios, which meets Google's variety guidance without waiting for all six.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Concept</th>
+<th>Length and ratios</th>
+<th>Hook (0 to 3 s)</th>
+<th>Beats</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>"This ad has run [N] days" (Ad Radar reveal)</td>
+<td>30 s 9:16 master; 15 s 9:16; 30 s 16:9; 20 s 1:1</td>
+<td>Presenter holds a phone showing a real niche ad and its run-day counter: "This ad has been running for [N] days. Brands don't pay for losers that long."</td>
+<td>3 to 8 s: "Brevo Ad Studio finds ads like this in your niche." 8 to 18 s: screen shows the product link pasted, Ad Radar sorted by days running, then the rebuilt static, video and UGC-style versions. 18 to 25 s: "Your product, their proven angle. Your first 3 free ads are waiting." 25 to 30 s: "Start for free" spoken and on screen, logo</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Pain POV: "Your best ad just died"</td>
+<td>25 to 30 s 9:16; 16:9 and 1:1 versions</td>
+<td>Handheld presenter reacts to falling results: "Your best ad stopped working on Tuesday. Now what?"</td>
+<td>3 to 5 s: "So I opened Brevo Ad Studio." 5 to 10 s: ad fatigue, and new creative every week costs time or money. 10 to 20 s: one product link in, a batch of new ads out, built on long-running ads. 20 to 26 s: "3 free ads, then plans from $19 a month." 26 to 30 s: "Start for free"</td>
+</tr>
+<tr>
+<td>3</td>
+<td>"One link in, [N] ads out" output montage</td>
+<td>20 s 9:16; 30 s 16:9</td>
+<td>"I pasted one product link into Brevo Ad Studio and got [N] ads back. Look."</td>
+<td>3 to 13 s: montage of real outputs at about 1 s each, with format labels. 13 to 17 s: "Every one is based on an ad that already ran for months." 17 to 20 s: "3 free ads. Start for free."</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Niche callout series (candles, skincare, pet, jewelry, apparel)</td>
+<td>20 to 25 s 9:16, 5 to 8 variants; 16:9 for the top two</td>
+<td>"Candle brands: Brevo Ad Studio found a candle ad that has run [N] days. Here's yours."</td>
+<td>3 to 12 s: the real long-running niche ad, then the rebuilt version for a sample product. 12 to 20 s: "Brevo Ad Studio does this for any product link." 20 to 25 s: "Start for free"</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ping-pong comparison: "From scratch or Brevo Ad Studio?"</td>
+<td>30 to 35 s 16:9 and 9:16</td>
+<td>Whiteboard question, spoken: "Making ads from scratch, or starting in Brevo Ad Studio from ads that already ran for months?"</td>
+<td>3 to 20 s: alternating lines (blank canvas versus long-running ads; guessed angles versus proven angles; hours per ad versus a batch from one link). 20 to 28 s: "3 free ads, then plans from $19 a month." 28 to 35 s: "Start for free"</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Native screen: the group chat</td>
+<td>15 to 20 s 9:16; 1:1</td>
+<td>Chat message pops in: "Our ads are dead again. Need new ones by Monday."</td>
+<td>4 to 10 s: presenter says "Brevo Ad Studio, one product link" while pasting the store's product link. 10 to 15 s: reply in the chat with a grid of new ads: "Done. Made with Brevo Ad Studio, 3 free ads to start." 15 to 20 s: "Start for free"</td>
+</tr>
+</tbody>
+</table></div>
+<p>The evidence behind the order is as follows. Concept 1 answers Zeely's live mechanism with proof Zeely cannot show. Concept 2 copies the shape of PushOwl's best YouTube asset. Concept 3 mirrors Creatify's output-first opening (<a target="_blank" rel="noopener" href="https://adstransparency.google.com/advertiser/AR04824503374521040897/creative/CR12856793740819300353">creative</a>). Concept 4 follows Zeely's niche segmentation. Concept 5 borrows Explee's 34 s whiteboard ping-pong, which reached 1,363,302 views (<a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=H2dRAO3C7PY">video</a>). Concept 6 translates Ad Studio's best Meta statics (memes and native screens) into video and is a test, with no YouTube precedent. The second wave, once the first wave has a winner, adds the following. Concept 7 is a creator demo comparing a chatbot's ad with Brevo Ad Studio (60 to 90 s 16:9, three hook variants, run for real before any third-party tool is named). Concept 8 is a 6 to 10 min tutorial run as skippable in-stream in US and CA, following Creatify's long runners. Concept 9 is paid creator integrations on ecommerce operator channels, later run as partnership ads. Concept 10 is a real customer's podcast-style testimonial, with permission. Concept 11 is a 15 s evergreen offer cut. Concept 12 is a 6 s bumper for remarketing.</p>
+<h3 id="targeting-exclusions-budgets-and-bidding">Targeting, exclusions, budgets and bidding</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Campaign or ad group</th>
+<th>Audience</th>
+<th>Channels</th>
+<th>Geos</th>
+<th>Budget</th>
+<th>Bidding</th>
+<th>Opens when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Y1 Prospecting, AG1 Search intent</td>
+<td>Custom segment of people who searched: Ad Studio's top 10 to 15 converting Search keywords once known, plus ai ad generator, ai ugc ads, product video ads, dropshipping ads, facebook ad creatives, rival brands (arcads, creatify, zeely, adcreative ai, predis ai, makeugc) and store-owner tasks (etsy ads, woocommerce marketing, amazon listing images)</td>
+<td>In-stream, in-feed</td>
+<td>US, CA, UK</td>
+<td>Shares $100/day</td>
+<td>Maximize Conversions on ADS_qualified_signup</td>
+<td>Gate passed and three concepts approved</td>
+</tr>
+<tr>
+<td>Y1, AG2 Tools and rivals</td>
+<td>Custom segment from URLs: ad-creative rivals, ecommerce app store pages, ecommerce SaaS (email and SMS, reviews, push)</td>
+<td>In-stream, in-feed</td>
+<td>US, CA, UK</td>
+<td>Shared</td>
+<td>Same</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Y1, AG3 Placements</td>
+<td>Tier A channel list (about 35), including Ben Heath (471K subscribers), Dara Denney (154K), Alex Fedotoff (87K), Konstantinos Doulgeridis (222K), Jon Loomer, Wholesale Ted (1.48M), The Ecom King (623K), MyWifeQuitHerJob (531K), Learn With Shopify (920K), Austin Rabin (217K), Travis Marziani (503K), Jungle Scout, Dylan Jahraus, heatherstudio, Starla Moore, Printify, Social Media Examiner and Davie Fogarty</td>
+<td>In-stream, in-feed</td>
+<td>US, CA, UK</td>
+<td>Shared</td>
+<td>Same</td>
+<td>Same; confirm placement targeting exists in the Demand Gen UI</td>
+</tr>
+<tr>
+<td>Y1, AG4 Shorts</td>
+<td>AG1 audience</td>
+<td>Shorts only, 9:16 assets</td>
+<td>US, CA, UK</td>
+<td>Shared</td>
+<td>Same</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Y1, AG5 Lookalike</td>
+<td>Narrow (about 2.5%) lookalike seeded from paying Ad Studio users, plus active PushOwl merchants if legal approves</td>
+<td>In-stream, in-feed</td>
+<td>US, CA, UK</td>
+<td>Shared</td>
+<td>Same; optimized targeting may be tested here only</td>
+<td>Seed has more than 100 active matched users</td>
+</tr>
+<tr>
+<td>Y2 EU5 prospecting</td>
+<td>AG1 and AG3 equivalents</td>
+<td>YouTube only</td>
+<td>DE, FR, IT, ES</td>
+<td>$50/day</td>
+<td>Maximize Conversions</td>
+<td>Y1 reaches Phase 2 and its cost per paid customer is within the ceiling</td>
+</tr>
+<tr>
+<td>Y3 Remarketing</td>
+<td>R1 to R5 (next section)</td>
+<td>YouTube plus Gmail, Discover and Display</td>
+<td>All seven</td>
+<td>$25/day</td>
+<td>Maximize Conversions</td>
+<td>R1 holds 100 active users in 30 days</td>
+</tr>
+<tr>
+<td>Y4 Long-form tutorial</td>
+<td>AG1 and AG5 audiences</td>
+<td>Skippable in-stream</td>
+<td>US, CA</td>
+<td>Set from Y1 results</td>
+<td>Maximize Conversions</td>
+<td>Y1 cost per qualified sign-up is at or under target</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sources for the audience design: custom segments, lookalikes and Google's acquisition recipe (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/15594567?hl=en">Google Ads Help</a>); channel list and subscriber counts read from each channel page on 3 Dec 2026 (<a target="_blank" rel="noopener" href="https://www.youtube.com/@BenHeath">Ben Heath</a>; <a target="_blank" rel="noopener" href="https://www.youtube.com/@WholesaleTed">Wholesale Ted</a>; <a target="_blank" rel="noopener" href="https://www.youtube.com/@THEECOMKING">The Ecom King</a>). Placement inventory is thin, because many brand and tool channels get only hundreds of views per video. That is why placements are one ad group, not the strategy.</p>
+<p>Two defaults widen audiences and must be handled before launch. Optimized targeting is on by default in Demand Gen, so switch it off in AG1 to AG4 (<a target="_blank" rel="noopener" href="https://ppc.land/google-pm-calls-100-a-day-the-floor-for-a-demand-gen-campaign/">PPC Land</a>). Since March 2026, Demand Gen lookalikes act as suggestions unless the account submits Google's opt-out form (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/16902001?hl=en">Google Ads Help</a>). Customer Match lists can be used for targeting only in accounts with 90 days of history and more than $50,000 of lifetime spend. Below that, they work for observation and exclusion only (<a target="_blank" rel="noopener" href="https://support.google.com/adspolicy/answer/6299717?hl=en">Customer Match policy</a>).</p>
+<p>Exclusion stack, set at account level:
+1. Inventory type Moderate or Limited.
+2. Exclude live streams and embedded videos.
+3. Exclude the "Content Suitable for Families" theme, which covers Made for Kids, and the Games themes (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/12764663?hl=en">Google Ads Help</a>).
+4. Exclude Tier B channels (Jordan Welch, Ac Hampton, AutoDS, Yomi Denzel, Neil Patel, Biaheza and other beginner or make-money-online audiences) and South Asia-focused ecommerce channels.
+5. Exclude all remarketing lists, paying users and, if legal approves, existing PushOwl and Brevo merchants from prospecting.
+6. Use Presence-only geo targeting on the seven geos, with India excluded.
+7. Review the "where ads showed" report after every $300 of spend and add gaming, music, kids and off-topic channels. Exclusion coverage is weaker on Shorts and in-feed, so check those closely.</p>
+<p>Bidding and budget follow Google's Demand Gen guide. The budget should be at least 10 times the target CPA, learning takes about 50 conversions, and any change needs another 30 to 50 conversions before it can be judged. Budget increases should be 15% at most, and click-based bidding should not be used for conversion efficiency (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/16797388?hl=en">Google Ads Help</a>). A Google Demand Gen product manager called $100 a day the bare-minimum best practice (<a target="_blank" rel="noopener" href="https://ppc.land/google-pm-calls-100-a-day-the-floor-for-a-demand-gen-campaign/">PPC Land</a>). At $100 a day, Y1 reaches the 50-conversion learning mark in a rolling 30 days only if a qualified sign-up costs $60 or less. Below that pace, keep Maximize Conversions, and if qualified sign-ups stay too rare, bid on "first generation completed" rather than on raw sign-up. Move to Target CPA after 50 qualified sign-ups in 30 days, with a target at the observed CPA and a budget of at least 10 times it. Pick the conversion goal before launch: changing it later causes the largest reset. YouTube CPMs are seasonal, at $5 to $7 or more in Oct to Nov against $1.98 to $2.50 in Jan to Feb (<a target="_blank" rel="noopener" href="https://www.storegrowers.com/youtube-ads-benchmarks/">Store Growers</a>), so judge early CPMs against the season they run in.</p>
+<h2 id="remarketing-follows-the-funnel-one-stage-per-audience">Remarketing follows the funnel, one stage per audience</h2>
+<p>Build every list from Google tag or GA4 events (there is no spend threshold) and run them as ad groups in one Demand Gen remarketing campaign (Y3). Display, Gmail and Discover are allowed here because the audience is already qualified. Lists serve on YouTube and Display only once they hold 100 active users in the last 30 days, and membership can run to 540 days (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/2472738?hl=en">Google Ads Help</a>). EEA users enter lists only with both consent signals granted (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/13695607?hl=en">Google Ads Help</a>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Definition</th>
+<th>Membership</th>
+<th>Excludes</th>
+<th>Channels</th>
+<th>Creative and message</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1 Visitors, no sign-up</td>
+<td>Visited ads.brevo.com or pricing, no sign_up</td>
+<td>30 days, with a hot 7-day sub-list</td>
+<td>Signed up, paid</td>
+<td>YouTube, Display, Gmail</td>
+<td>15 to 30 s demo, Concept 1 or 3 cutdown: "Paste your product link, get 3 free ads. Start for free."</td>
+</tr>
+<tr>
+<td>R2 Signed up, no ad generated</td>
+<td>sign_up without a first generation</td>
+<td>14 days</td>
+<td>Generated, paid</td>
+<td>YouTube in-feed, Gmail</td>
+<td>Flow from pasted link to finished ad in under 10 s: "Your 3 free ads are waiting." Deep-link into the app</td>
+</tr>
+<tr>
+<td>R3 Generated, no trial</td>
+<td>First generation, no trial_start</td>
+<td>30 days</td>
+<td>Trial, paid</td>
+<td>YouTube, Display</td>
+<td>Proof: real before-and-after rebuilds with run-day counts; statics, video and UGC-style side by side</td>
+</tr>
+<tr>
+<td>R4 Trial, not paid</td>
+<td>trial_start without a paid invoice</td>
+<td>7 days (3-day trial plus grace)</td>
+<td>Paid</td>
+<td>YouTube, Gmail</td>
+<td>Plan value: Studio Mini $19 against Studio $49, and what the plan unlocks; no fake urgency</td>
+</tr>
+<tr>
+<td>R5 Churned</td>
+<td>Cancelled a paid plan</td>
+<td>90 to 180 days</td>
+<td>Re-subscribed</td>
+<td>YouTube</td>
+<td>New formats and features in Brevo Ad Studio</td>
+</tr>
+<tr>
+<td>X Paying customers</td>
+<td>Active subscription</td>
+<td>540 days</td>
+<td>n/a</td>
+<td>Excluded from all prospecting and from R1 to R4</td>
+<td>None</td>
+</tr>
+</tbody>
+</table></div>
+<p>Five operating rules complete the plan.</p>
+<ol>
+<li>Merge R2 to R4 into one "signed up, not paid" list until each clears 100 active users in 30 days, which is likely at launch spend.</li>
+<li>Demand Gen cannot cap frequency. If R1's frequency climbs beyond about 10 impressions per user over 30 days, move R1 into a Video reach campaign with a hard cap. The Semrush YouTube case capped frequency at 7 a day and 10 a month (<a target="_blank" rel="noopener" href="https://business.google.com/uk/think/search-and-video/semrush-youtube-product-promotion-strategy/">Think with Google</a>).</li>
+<li>Use the 6 s bumper (Concept 12) for R1 and R3 frequency once the first wave has a proven visual.</li>
+<li>On Search, attach R1 to R3 and the paying-customer list in observation mode. Once R3 holds enough users, bid higher on core terms for people who generated but did not start a trial.</li>
+<li>Keep the paying-customer list as a Customer Match exclusion everywhere. Personalized ads never serve on Made for Kids content, which the exclusion stack already removes (<a target="_blank" rel="noopener" href="https://support.google.com/adspolicy/answer/9683742?hl=en">Google Ads policy</a>).</li>
+</ol>
+<h2 id="judge-google-on-cost-per-paid-customer-with-meta-as-the-bar">Judge Google on cost per paid customer, with Meta as the bar</h2>
+<p>Meta is the benchmark Google must beat. Static100 sign-ups cost about $10 to $18 each, and a handful of $49 trials and one $19 paid plan were traced to Meta in its first week (owner's brief; earlier internal notes cited $5 to $12 for the best individual statics, and this plan uses the owner's current range). Google's case cannot rest on sign-up cost, where US Search will lose on planning maths. It rests on whether Google sign-ups qualify, start trials and pay at higher rates. Apply the same PostHog definitions to Meta and Google, and compare cost per trial start and cost per paid customer side by side.</p>
+<p>The ceiling is an owner decision. The proposal is to cap cost per paid customer at $150 until real retention data exists. That equals about 8 months of Studio Mini or 3 months of Studio at list price, so it is a payback-based guardrail, not an observed number. The maximum affordable cost per qualified sign-up then equals the ceiling multiplied by the share of qualified sign-ups that pay:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ceiling per paid customer</th>
+<th>5% of qualified sign-ups pay</th>
+<th>10% pay</th>
+<th>20% pay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$150</td>
+<td>$7.50</td>
+<td>$15</td>
+<td>$30</td>
+</tr>
+<tr>
+<td>$300</td>
+<td>$15</td>
+<td>$30</td>
+<td>$60</td>
+</tr>
+</tbody>
+</table></div>
+<p>This table is the plan's most important reality check. At planning costs of $95 (US core) or $60 (UK and CA core) per qualified sign-up, core Search pays back only if Google traffic converts to paid at rates far above what freemium funnels usually see. The UGC, product-media and competitor pockets ($30 to $45) and YouTube are where Google is most likely to clear the bar.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Definition</th>
+<th>Launch guardrail (proposal)</th>
+<th>Source of the anchor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cost per paid customer</td>
+<td>Spend divided by ADS_paid, per campaign</td>
+<td>At or under the owner's ceiling ($150 proposed)</td>
+<td>List-price payback</td>
+</tr>
+<tr>
+<td>Cost per trial start</td>
+<td>Spend divided by ADS_trial_start</td>
+<td>At or under 2 times Meta's on the same definition</td>
+<td>Meta Static100 cohort</td>
+</tr>
+<tr>
+<td>Cost per qualified sign-up</td>
+<td>Bidding goal</td>
+<td>Search: pocket planning costs above; YouTube: $40 (2 times the top of Meta's $10 to $18 sign-up range, rounded)</td>
+<td>Keyword Planner low bids for Search; 2 times Meta for YouTube (proposal)</td>
+</tr>
+<tr>
+<td>Sign-up to qualified rate</td>
+<td>ADS_qualified_signup divided by ADS_signup</td>
+<td>50% planning rate</td>
+<td>Planning assumption</td>
+</tr>
+<tr>
+<td>Click to sign-up rate (Search)</td>
+<td>Sign-ups divided by clicks</td>
+<td>20% planning rate; below 10% after 200 clicks means fix the page first</td>
+<td>Planning assumption</td>
+</tr>
+<tr>
+<td>Search CTR</td>
+<td>Clicks divided by impressions on Tier 1 exact</td>
+<td>Rewrite the RSA if below 3% after 1,000 impressions</td>
+<td>LocaliQ all-industry average 6.64%</td>
+</tr>
+<tr>
+<td>YouTube hook rate</td>
+<td>Viewers past 3 s, or played to 25%</td>
+<td>25% or more</td>
+<td>PushOwl teardown</td>
+</tr>
+<tr>
+<td>YouTube view rate (9:16)</td>
+<td>Views divided by impressions</td>
+<td>15% or more</td>
+<td>PushOwl 9:16 range 17.9 to 41.0%</td>
+</tr>
+<tr>
+<td>Demand Gen CTR</td>
+<td>Clicks divided by impressions</td>
+<td>1% or more on Shorts and in-feed</td>
+<td>YouTube benchmark notes (<a target="_blank" rel="noopener" href="https://www.storegrowers.com/demand-gen-benchmarks/">Store Growers</a>)</td>
+</tr>
+<tr>
+<td>Junk share</td>
+<td>Sign-ups with non-store URLs or duplicate store domains</td>
+<td>Under 25% of sign-ups per campaign</td>
+<td>Proposal</td>
+</tr>
+</tbody>
+</table></div>
+<p>Kill rules:
+1. Pause any Search keyword or ad group whose spend reaches 3 times its planning cost per qualified sign-up with zero qualified sign-ups.
+2. Pause any ad group whose sign-up-to-qualified rate falls below half the account average after 20 sign-ups.
+3. Pause a YouTube concept after $150 of spend if its 9:16 view rate is under 15% or its CTR is under 0.5%. Pause a YouTube ad group at 3 times the $40 target ($120) with zero qualified sign-ups.
+4. Once a campaign has 30 qualified sign-ups, compare its cost per trial start with Meta's. Above 2 times Meta, hold the budget flat and shift spend to cheaper pockets. Above 3 times, pause.
+5. Once a campaign has 10 paid customers, compare cost per paid with the ceiling. If it is above the ceiling, cut the campaign back to its cheapest ad groups. Brand stays on regardless.</p>
+<p>Scale rules:
+1. Search: raise the budget by about 20% when CPA is within 10% of target over the last 30 qualified sign-ups, the qualified-to-trial rate is at or above Meta's, and the campaign is losing impression share to budget. Wait for 30 more qualified sign-ups before the next step. Cut by 20% when CPA runs 25% or more over target across the last 30.
+2. Demand Gen: raise the budget by at most 15% when cost per qualified sign-up is at or under target over 50 conversions and qualified-to-trial is at or above Meta's. Wait for 30 to 50 conversions before the next change.
+3. Expansion (broad match, AI Max, the Phase 2 test groups, EU5 YouTube, long-form in-stream) opens only through the thresholds above. Search Partners, Display expansion and Performance Max stay off unless an experiment on the value ladder shows equal or better cost per paid customer.</p>
+<h2 id="risks-open-questions-and-the-decisions-only-the-owner-can-make">Risks, open questions and the decisions only the owner can make</h2>
+<h3 id="risks">Risks</h3>
+<ol>
+<li>Unit economics. US core CPCs average $34 to $44 historically, and even at the low bid a qualified sign-up costs about $95 on planning maths. US core may never pay back, which is why it runs capped and can be deferred.</li>
+<li>Shrinking demand. "ai ad generator" fell from 2,900 to 1,600 monthly searches between Mar and Oct 2026. Arcads fell from 14,800 to 8,100, AdCreative AI from 3,600 to 1,300 and Creatify from 9,900 to 6,600 (<a target="_blank" rel="noopener" href="https://developers.google.com/google-ads/api/rest/reference/rest/v25/customers/generateKeywordHistoricalMetrics">Keyword Planner</a>). Brand and competitor pockets will not grow on their own.</li>
+<li>Automation drift. AI Max auto-upgrades started in September 2026 without opt-in (<a target="_blank" rel="noopener" href="https://www.lunio.ai/blog/ai-max-auto-upgrade-survival-guide">Lunio</a>). Lookalike suggestion mode and optimized targeting widen YouTube audiences by default. Auto-applied recommendations add broad match. Each one quietly breaks the store-owners-only goal, so recheck every setting after each threshold step.</li>
+<li>Measurement fragility. Google sign-in drops URL parameters, new offline-import adopters are blocked from the Google Ads API, and EU5 consent reduces observed conversions. Smart Bidding on a broken signal buys junk efficiently.</li>
+<li>Zeely on YouTube. It makes the same promise, at $1 a day, in all seven geos, with about 700 ads. Ad Studio's creative has to show real run-day proof, or it reads as a copy.</li>
+<li>Trademark complaints. Rival names stay out of ad text. Comparison pages need verified, dated prices.</li>
+<li>Free-plan junk. "3 free ads" attracts freebie seekers. The product-URL qualifier, price in the ad and the NEG01 list are the defence.</li>
+<li>Brand-term ambiguity. UK "magicfit" volume probably includes unrelated products.</li>
+<li>AI disclosure. AI presenters or scenes need labels in the EU, California and New York (<a target="_blank" rel="noopener" href="https://support.google.com/google-ads/answer/16041697">Google Shorts guidance</a>).</li>
+</ol>
+<h3 id="open-questions-to-settle-during-phase-0">Open questions to settle during Phase 0</h3>
+<ol>
+<li>Whether new Search campaigns created now default to AI Max and final URL expansion (check in the UI at build).</li>
+<li>Whether Segment's developer token is allowlisted for offline imports into a new account (send a test conversion).</li>
+<li>Whether Google requires verified consent for UK traffic (treat it as EEA until confirmed).</li>
+<li>Whether Demand Gen placement targeting is available in this account (Google's help page says yes, older practitioner sources say no).</li>
+<li>The lookalike seed minimum (Google Help says more than 100 active matched users, the API docs say 1,000).</li>
+<li>Whether Google's October 2026 editorial policy update affects "alternative to" pages (<a target="_blank" rel="noopener" href="https://support.google.com/adspolicy/answer/18287059">Google Ads Help</a>).</li>
+<li>Whether free-plan output is watermarked, whether the free plan needs a card, and the current Studio Mini allowance ("up to 100 ads" on one reading, "1,500 credits" in October notes). None of these may appear in copy until confirmed.</li>
+<li>Whether journey-aware bidding is open to a new account.</li>
+</ol>
+<h3 id="decisions-needed-from-the-owner">Decisions needed from the owner</h3>
+<ol>
+<li>Google Ads account. Keyword research ran through the connected PushOwl account (customer 8465254800), which has no Ad Studio campaigns (<a target="_blank" rel="noopener" href="https://developers.google.com/google-ads/api/rest/reference/rest/v25/customers/generateKeywordHistoricalMetrics">Keyword Planner method</a>). The recommendation is a dedicated Ad Studio account under Brevo's manager account, billed in USD, so that conversion goals and Smart Bidding learn only from Ad Studio. The trade-off is Customer Match targeting, which needs more than $50,000 of lifetime spend and 90 days of history. A new account can use lists only for exclusion and observation, while the PushOwl or Brevo account may already qualify.</li>
+<li>Coordination with Brevo's core paid search. brevo.com runs 40+ US Search ads and appears among bidders on "video ads" (<a target="_blank" rel="noopener" href="https://www.spyfu.com/overview/domain?query=creatify.ai">SpyFu</a>). Agree negatives so the two accounts do not meet in the same auctions.</li>
+<li>Phase 1 budget. The full plan is $190 a day on Search plus $125 a day on YouTube. The lean plan is $120 a day on Search, adding US core after 30 Google qualified sign-ups, plus $100 a day on YouTube.</li>
+<li>The cost-per-paid-customer ceiling ($150 proposed) and the stage values, from PostHog cohorts.</li>
+<li>An engineering owner for Phase 0: click-ID persistence through Google OAuth, the server-side qualified sign-up with URL validation, Segment mapping and consent states.</li>
+<li>Local-language Search in DE, FR, IT and ES. Proceed only if landing pages are localized, because the product is English only. Until then, run EU5 English only.</li>
+<li>Comparison pages. Get legal sign-off to name Arcads, Zeely, Creatify and Predis, and verify each rival's price before publishing.</li>
+<li>Merchant lists. Decide whether PushOwl and Brevo merchant emails may be uploaded for Customer Match exclusion and lookalike seeding. This needs a privacy check, especially for EEA merchants.</li>
+<li>Lookalike suggestion mode. Decide whether to file Google's opt-out to keep lookalikes strict (recommended).</li>
+<li>Presenter and channel. Choose a real or AI presenter (the AI option triggers disclosure) and decide which YouTube channel hosts the ad uploads.</li>
+<li>Creator integrations. Set a budget for dedicated videos on ecommerce operator channels and decide whether to run an affiliate payout via Tolt (one payout after the final video), as Higgsfield and InVideo use affiliates to scale YouTube.</li>
+</ol>
+<h2 id="conclusion">Conclusion</h2>
+<p>Google is a precision instrument for Ad Studio, not a volume engine. Search's real job is to answer one question cheaply: do people who search for an AI ad maker, a UGC tool or a rival's pricing qualify, start trials and pay at rates Meta's cheaper sign-ups cannot match? The cheapest pockets (UGC and product media, competitor pricing and review searches, UK and CA, and the brand) answer it for a few thousand dollars, while the US core head terms only earn more budget if that answer is strongly yes. The qualified sign-up is the hinge of the whole plan. Requiring a real store URL before Google counts a conversion makes the product itself the audience filter, so every automated bidder learns from store owners even where targeting is loose.</p>
+<p>On YouTube, the advantage is evidential, not technical. Every rival, Zeely included, says its ads are winners; only Ad Studio can put a real "this ad has run [N] days" counter next to the rebuilt ad. That one frame is the creative moat, and it should open the first video. The first true decision point is a count, not a date: once Google has produced about 30 qualified sign-ups and its first trials, compare cost per trial against Meta on identical definitions, then scale, hold or cut by the rules above.</p>
+</div></body></html>

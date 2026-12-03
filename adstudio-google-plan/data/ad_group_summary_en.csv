@@ -1,0 +1,70 @@
+ad_group,geo,keywords_listed,distinct_google_clusters,clusters_with_volume,combined_monthly_volume_deduped,vol_weighted_avg_low_top_of_page_bid_usd,vol_weighted_avg_high_top_of_page_bid_usd
+EN01 AI Ad Generator,us,18,15,14,4810,9.45,42.85
+EN01 AI Ad Generator,uk,18,15,14,750,5.92,20.63
+EN01 AI Ad Generator,ca,18,15,14,780,6.34,24.47
+EN02 AI Ad Creatives (static),us,9,8,7,330,7.78,38.11
+EN02 AI Ad Creatives (static),uk,9,8,7,90,3.77,13.73
+EN02 AI Ad Creatives (static),ca,9,8,7,80,9.45,44.73
+EN03 AI Video Ads,us,8,8,8,1770,7.98,35.48
+EN03 AI Video Ads,uk,8,8,8,180,5.0,18.34
+EN03 AI Video Ads,ca,8,8,8,210,5.55,22.28
+EN04 Product and Ecommerce Ads,us,20,18,15,360,6.91,36.39
+EN04 Product and Ecommerce Ads,uk,20,18,14,140,4.65,18.73
+EN04 Product and Ecommerce Ads,ca,20,18,12,120,7.68,24.01
+EN05 Store Platform Ads,us,15,15,12,230,13.32,117.26
+EN05 Store Platform Ads,uk,15,15,12,120,15.02,68.87
+EN05 Store Platform Ads,ca,15,15,12,120,13.36,78.9
+EN06 Facebook and Instagram Ad Maker,us,21,14,14,890,7.14,36.82
+EN06 Facebook and Instagram Ad Maker,uk,21,14,14,260,5.08,17.47
+EN06 Facebook and Instagram Ad Maker,ca,21,14,14,170,6.27,22.34
+EN07 Meta Ad Creatives,us,8,4,4,360,8.2,28.6
+EN07 Meta Ad Creatives,uk,8,4,4,120,3.83,15.69
+EN07 Meta Ad Creatives,ca,8,4,4,70,5.8,20.95
+EN08 TikTok Ad Maker,us,11,9,9,450,15.14,117.11
+EN08 TikTok Ad Maker,uk,11,9,9,130,4.45,41.78
+EN08 TikTok Ad Maker,ca,11,9,9,140,4.19,69.27
+EN09 AI UGC Ads,us,15,15,13,1300,4.47,34.19
+EN09 AI UGC Ads,uk,15,15,13,280,3.21,14.38
+EN09 AI UGC Ads,ca,15,15,13,250,2.56,16.64
+EN10 AI Product Video and Photo,us,13,13,13,1610,3.83,21.01
+EN10 AI Product Video and Photo,uk,13,13,13,420,2.64,12.12
+EN10 AI Product Video and Photo,ca,13,13,13,230,2.96,11.52
+EN11 Winning Ads and Ad Spy (test),us,22,18,18,1550,6.44,70.52
+EN11 Winning Ads and Ad Spy (test),uk,22,18,18,510,10.85,62.38
+EN11 Winning Ads and Ad Spy (test),ca,22,18,18,250,3.58,14.46
+"EN12 Generic Ad Maker (test, exact only)",us,30,19,19,16010,8.13,41.49
+"EN12 Generic Ad Maker (test, exact only)",uk,30,19,19,2750,5.48,29.0
+"EN12 Generic Ad Maker (test, exact only)",ca,30,19,19,1930,5.66,26.0
+"EN13 UGC Generic (test, exact only)",us,9,7,7,3450,2.63,20.89
+"EN13 UGC Generic (test, exact only)",uk,9,7,7,650,2.33,11.73
+"EN13 UGC Generic (test, exact only)",ca,9,7,7,540,2.15,14.41
+EN14 Ecommerce and Meta Ads Generic (test),us,14,11,11,5960,8.3,42.78
+EN14 Ecommerce and Meta Ads Generic (test),uk,14,11,11,770,6.59,32.61
+EN14 Ecommerce and Meta Ads Generic (test),ca,14,11,11,750,6.13,32.12
+EN15 Free AI Ad Maker (test),us,10,8,8,2080,7.27,34.32
+EN15 Free AI Ad Maker (test),uk,10,8,8,400,4.5,19.05
+EN15 Free AI Ad Maker (test),ca,10,8,8,290,4.94,20.43
+CMP01 AdCreative.ai,us,10,8,8,4680,6.54,87.22
+CMP01 AdCreative.ai,uk,10,8,8,1340,4.27,51.53
+CMP01 AdCreative.ai,ca,10,8,8,1170,4.34,60.56
+CMP02 Creatify,us,8,7,7,13920,6.53,23.23
+CMP02 Creatify,uk,8,7,7,2260,2.02,16.64
+CMP02 Creatify,ca,8,7,7,2090,3.04,15.49
+CMP03 Arcads,us,8,8,8,16970,1.55,14.36
+CMP03 Arcads,uk,8,8,8,5070,1.01,8.19
+CMP03 Arcads,ca,8,8,8,3580,1.1,10.16
+"CMP04 SMB ad makers (Zeely, Predis, Quickads)",us,14,13,13,52620,1.97,25.08
+"CMP04 SMB ad makers (Zeely, Predis, Quickads)",uk,14,13,13,10190,1.52,16.35
+"CMP04 SMB ad makers (Zeely, Predis, Quickads)",ca,14,13,13,6320,1.77,19.72
+"CMP05 Performance creative tools (Pencil, Icon, Atria, MagicBrief, Madgicx, Foreplay)",us,17,17,17,16200,2.48,22.2
+"CMP05 Performance creative tools (Pencil, Icon, Atria, MagicBrief, Madgicx, Foreplay)",uk,17,17,17,4660,1.63,14.47
+"CMP05 Performance creative tools (Pencil, Icon, Atria, MagicBrief, Madgicx, Foreplay)",ca,17,17,17,2480,3.49,24.0
+"CMP06 AI UGC video tools (MakeUGC, Topview, Tagshop, Mintly, Billo, Explee)",us,9,9,9,19110,1.99,15.56
+"CMP06 AI UGC video tools (MakeUGC, Topview, Tagshop, Mintly, Billo, Explee)",uk,9,9,9,3120,1.93,15.29
+"CMP06 AI UGC video tools (MakeUGC, Topview, Tagshop, Mintly, Billo, Explee)",ca,9,9,9,2940,2.36,20.52
+"CMP07 AI video generalists (Higgsfield, InVideo, Holo) - modifiers only",us,8,8,8,5740,1.67,21.57
+"CMP07 AI video generalists (Higgsfield, InVideo, Holo) - modifiers only",uk,8,8,8,1820,1.89,16.44
+"CMP07 AI video generalists (Higgsfield, InVideo, Holo) - modifiers only",ca,8,8,8,1510,1.5,13.29
+Tier 4 informational/navigational,us,27,26,25,250490,7.75,45.21
+Tier 4 informational/navigational,uk,27,26,25,72350,6.22,153.98
+Tier 4 informational/navigational,ca,27,26,25,51180,5.45,38.77
