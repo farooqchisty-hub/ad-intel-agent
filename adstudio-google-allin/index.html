@@ -1,0 +1,160 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad Studio Google Search: one campaign, real bids</title><style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#5d5d58;--line:#e4e1d8;--card:#fff;--acc:#006a43;--th:#f2f0ea}
+@media (prefers-color-scheme:dark){:root{--bg:#121412;--fg:#e9e8e3;--mut:#a3a39b;--line:#2c2f2c;--card:#1a1d1a;--acc:#6fd3a3;--th:#202420}}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:32px 16px 80px}
+.kicker{color:var(--acc);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:8px 0 12px} h2{font-size:24px;margin:48px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:19px;margin:28px 0 8px} h4{font-size:16px;margin:22px 0 6px;color:var(--acc)}
+a{color:var(--acc)} p,li{max-width:78ch} .meta{color:var(--mut);font-size:14px}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:20px 0}
+nav.toc ol{margin:6px 0 0;padding-left:20px} nav.toc li{margin:3px 0}
+.tw{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px} th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:600;white-space:nowrap} tr:last-child td{border-bottom:0}
+
+.big{font-size:18px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:14px 18px}</style></head><body><div class="wrap">
+<div class="kicker">Brevo Ad Studio · Google Search · launch plan · 7 Dec 2026 · <a href="../adstudio-google-bids/">old bids page</a></div>
+<h1>One Search Campaign, Bid to Actually Show</h1>
+<p class="meta">PushOwl Google Ads 846-525-4800. Bid ranges are Google's own Keyword Planner numbers (pulled 7 Dec via DataForSEO); rival CPCs from SpyFu across 12 competitor domains (Arcads, Creatify, AdCreative, MakeUGC, Predis, TopView, Quickads, Foreplay, HeyGen and others).</p>
+<p class="big">Why nothing served: our max CPCs ($1.25 to $3.50) sit under Google's lowest top-of-page bid on every core keyword ($7 to $11 in the US). The fix is one campaign, 79 ad-making keywords, Manual CPC at <strong>$20</strong> for ad-maker searches and <strong>$12</strong> for AI UGC searches, <strong>$150/day</strong>. The 4 current AS Search campaigns (all at 0 impressions) get paused.</p>
+<nav class="toc"><strong>Contents</strong><ol><li><a href="#why">Why we got zero impressions</a></li><li><a href="#campaign">The campaign</a></li><li><a href="#math">What it costs per sign-up</a></li><li><a href="#keywords">Keywords and bids</a></li><li><a href="#out">Left out on purpose</a></li><li><a href="#neg">Negatives</a></li><li><a href="#rules">Scale and stop rules</a></li><li><a href="#launch">Launch steps</a></li></ol></nav>
+<h2 id="why">Why we got zero impressions</h2>
+<ul>
+<li>Google publishes a low and a high top-of-page bid per keyword. The low one is roughly the entry ticket to page 1. For "ad maker" it is $9.12, for "ai ad generator" $8.19, for "video ad maker" $8.00, for "ai ugc ads" $4.77.</li>
+<li>Our bids since 4 Dec: $3.50 on /ads-maker groups, $2.00 on /ugc-ads groups, $1.25 to $2.25 on competitor terms. Every one is under the entry ticket, so the ads never cleared the bar to show.</li>
+<li>The rivals pay real money here. Google's own average CPC paid on "ad maker" is $43.82, on "ai ad generator" $34.80, on "create ads" $53.97. SpyFu's estimates are lower ($2.50 to $11) and SpyFu runs 4x to 7x under Google in the US, so we plan on Google's numbers.</li>
+<li>Brevo's main account also sends clicks to ads.brevo.com through final URL expansion, and Google shows only one ad per domain per auction. The drafted note to the search team (exclude ads.brevo.com) should go out on launch day so the two accounts don't compete.</li>
+</ul>
+<h2 id="campaign">The campaign</h2>
+<div class="tw"><table><tbody>
+<tr><th>Name</th><td>AS | Search | Ad maker all-in | 7 countries</td></tr>
+<tr><th>Budget</th><td>$150/day. Replaces the 4 current AS Search campaigns ($110/day budgeted, $0 spent).</td></tr>
+<tr><th>Bidding</th><td>Manual CPC, no enhanced CPC. Max CPC $20 on ad-maker groups, $12 on the UGC group. Google charges just enough to beat the next ad, so the actual CPC usually lands under the max; we plan on 70% of it.</td></tr>
+<tr><th>Why not Maximize Clicks or conversions</th><td>The account has no Ad Studio conversion history, and the MF relaunch on Maximize Conversions also got 0 impressions. Manual CPC is the only setting where we decide the bid.</td></tr>
+<tr><th>Countries</th><td>US, CA, UK, DE, FR, IT, ES (English searches). Bid adjustments: US 100%, CA 80%, UK 60%, DE 50%, FR/IT/ES 40%. These follow Google's own UK and CA price ranges, which run 40% to 50% under the US.</td></tr>
+<tr><th>Networks</th><td>Google Search only. No search partners, no Display. Final URL expansion off.</td></tr>
+<tr><th>Match types</th><td>Exact and phrase for every keyword. No broad.</td></tr>
+<tr><th>Ad groups</th><td>4, all in this one campaign so each search sees a matching headline. 3 land on /ads-maker (48% of Google visitors sign up there), 1 lands on /ugc-ads (28%).</td></tr>
+<tr><th>Ads</th><td>Move over the approved RSAs from the current Core and UGC campaigns (3 free ads, no credit card, plans from $19/month, Brevo Ad Studio). One RSA per group, headline 1 pinned to the group's term ("AI Ad Generator", "AI Video Ad Maker", "Facebook Ad Maker", "AI UGC Ads").</td></tr>
+<tr><th>Tracking</th><td>ADS_signup, ADS_qualified_signup, ADS_trial_start and ADS_paid already import from PostHog and the paid Worker. Nothing new to build.</td></tr>
+</tbody></table></div>
+<h2 id="math">What it costs per sign-up</h2>
+<div class="tw"><table><thead><tr><th>Ad group</th><th>Keywords</th><th>Lands on</th><th>US searches/mo</th><th>UK / CA searches</th><th>Google top-of-page range (median kw)</th><th>Our max CPC</th><th>Expected CPC</th><th>Expected cost per sign-up</th></tr></thead><tbody><tr><td>AI ad maker</td><td>45</td><td>/ads-maker</td><td>19,670</td><td>3,640 / 2,760</td><td>$8.26 to $39.02</td><td><strong>$20</strong></td><td>~$14.00</td><td>~$35.00</td></tr>
+<tr><td>AI video and commercial ads</td><td>14</td><td>/ads-maker</td><td>4,920</td><td>670 / 600</td><td>$8.00 to $39.32</td><td><strong>$20</strong></td><td>~$14.00</td><td>~$35.00</td></tr>
+<tr><td>Facebook and Instagram ad maker</td><td>8</td><td>/ads-maker</td><td>880</td><td>250 / 120</td><td>$7.08 to $46.58</td><td><strong>$20</strong></td><td>~$14.00</td><td>~$35.00</td></tr>
+<tr><td>AI UGC ads</td><td>12</td><td>/ugc-ads</td><td>4,460</td><td>830 / 700</td><td>$4.20 to $26.91</td><td><strong>$12</strong></td><td>~$8.40</td><td>~$35.00</td></tr></tbody></table></div>
+<ul>
+<li>Sign-up rates used: 40% on /ads-maker (measured 48%), 24% on /ugc-ads (measured 28%). Both are measured on Google paid visitors in PostHog.</li>
+<li>At $150/day that is about 11 clicks and 4 sign-ups a day, near $35 per sign-up.</li>
+<li>That is about 2x Meta's $16 per sign-up. Search only earns its place if these sign-ups start trials and pay at a higher rate than Meta's, and that is what the rules below judge.</li>
+<li>Google UK and CA price ranges sit 40% to 50% under the US, so the blended cost should come in under these US-based figures.</li>
+</ul>
+<h2 id="keywords">Keywords and bids</h2>
+<p>79 keywords, 29,930 US searches a month plus 5,390 UK and 4,180 CA. "Where we land" compares our max CPC with Google's US range: under the low bid means we don't show, between low and high means page 1 with part of the top slots.</p>
+<h3>AI ad maker · max CPC $20 · lands on /ads-maker</h3><div class='tw'><table><thead><tr><th>Keyword (exact + phrase)</th><th>US searches/mo</th><th>Google low top-of-page bid</th><th>Google high top-of-page bid</th><th>Google avg CPC paid</th><th>SpyFu rival exact CPC</th><th>UK / CA searches</th><th>Where $20 lands us</th></tr></thead><tbody><tr><td>ai ad generator</td><td>1,900</td><td>$8.19</td><td>$38.90</td><td>$34.80</td><td>n/a</td><td>260 / 320</td><td>Page 1, some top</td></tr>
+<tr><td>ai advertisement generator</td><td>1,900</td><td>$8.19</td><td>$38.90</td><td>$34.80</td><td>n/a</td><td>260 / 320</td><td>Page 1, some top</td></tr>
+<tr><td>ad maker</td><td>1,000</td><td>$9.12</td><td>$40.34</td><td>$43.82</td><td>$2.54</td><td>260 / 170</td><td>Page 1, some top</td></tr>
+<tr><td>make an ad</td><td>1,000</td><td>$9.12</td><td>$40.34</td><td>$43.82</td><td>n/a</td><td>260 / 170</td><td>Page 1, some top</td></tr>
+<tr><td>ai generated ads</td><td>1,000</td><td>$6.17</td><td>$29.17</td><td>$30.08</td><td>n/a</td><td>170 / 110</td><td>Page 1, some top</td></tr>
+<tr><td>ai-generated ads</td><td>1,000</td><td>$6.17</td><td>$29.17</td><td>$30.08</td><td>n/a</td><td>170 / 110</td><td>Page 1, some top</td></tr>
+<tr><td>ai ad maker</td><td>880</td><td>$9.40</td><td>$40.87</td><td>$37.87</td><td>n/a</td><td>170 / 140</td><td>Page 1, some top</td></tr>
+<tr><td>ad creator</td><td>880</td><td>$11.31</td><td>$77.26</td><td>$53.97</td><td>$3.73</td><td>260 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>create ads</td><td>880</td><td>$11.31</td><td>$77.26</td><td>$53.97</td><td>n/a</td><td>260 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>free ad maker</td><td>720</td><td>$7.42</td><td>$39.02</td><td>$33.57</td><td>n/a</td><td>140 / 90</td><td>Page 1, some top</td></tr>
+<tr><td>ad maker free</td><td>720</td><td>$7.42</td><td>$39.02</td><td>$33.57</td><td>n/a</td><td>140 / 90</td><td>Page 1, some top</td></tr>
+<tr><td>ad creator free</td><td>720</td><td>$7.42</td><td>$39.02</td><td>$33.57</td><td>n/a</td><td>140 / 90</td><td>Page 1, some top</td></tr>
+<tr><td>make an ad free</td><td>720</td><td>$7.42</td><td>$39.02</td><td>$33.57</td><td>n/a</td><td>140 / 90</td><td>Page 1, some top</td></tr>
+<tr><td>ad generator</td><td>480</td><td>$8.42</td><td>$43.25</td><td>$41.71</td><td>$1.86</td><td>50 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>ads generator</td><td>480</td><td>$8.42</td><td>$43.25</td><td>$41.71</td><td>n/a</td><td>50 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>advertisement generator</td><td>480</td><td>$8.42</td><td>$43.25</td><td>$41.71</td><td>n/a</td><td>50 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>ai ad generator free</td><td>480</td><td>$6.66</td><td>$26.44</td><td>$23.63</td><td>n/a</td><td>90 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>ai ads generator</td><td>390</td><td>$11.28</td><td>$48.72</td><td>$35.80</td><td>n/a</td><td>70 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>free ai ad generator</td><td>390</td><td>$7.68</td><td>$37.07</td><td>$39.20</td><td>n/a</td><td>70 / 50</td><td>Page 1, some top</td></tr>
+<tr><td>best ai ad generator free</td><td>320</td><td>$5.50</td><td>$25.74</td><td>$24.05</td><td>n/a</td><td>70 / 40</td><td>Page 1, some top</td></tr>
+<tr><td>ai ad platform</td><td>320</td><td>$11.05</td><td>$53.60</td><td>$71.05</td><td>n/a</td><td>20 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>best ai ad generator</td><td>260</td><td>$9.93</td><td>$42.72</td><td>$35.68</td><td>n/a</td><td>30 / 30</td><td>Page 1, some top</td></tr>
+<tr><td>ad builder</td><td>260</td><td>$12.78</td><td>$57.50</td><td>$38.65</td><td>$7.96</td><td>50 / 30</td><td>Page 1, some top</td></tr>
+<tr><td>create ads with ai</td><td>210</td><td>$8.96</td><td>$49.02</td><td>$37.81</td><td>n/a</td><td>30 / 30</td><td>Page 1, some top</td></tr>
+<tr><td>create ad with ai</td><td>210</td><td>$8.96</td><td>$49.02</td><td>$37.81</td><td>n/a</td><td>30 / 30</td><td>Page 1, some top</td></tr>
+<tr><td>advertisement maker</td><td>210</td><td>$6.37</td><td>$31.87</td><td>$32.16</td><td>n/a</td><td>40 / 30</td><td>Page 1, some top</td></tr>
+<tr><td>ad maker ai</td><td>170</td><td>$12.29</td><td>$50.04</td><td>$48.87</td><td>n/a</td><td>40 / 30</td><td>Page 1, some top</td></tr>
+<tr><td>ai ad maker free</td><td>170</td><td>$8.26</td><td>$33.49</td><td>$31.39</td><td>n/a</td><td>40 / 30</td><td>Page 1, some top</td></tr>
+<tr><td>online ad maker free</td><td>170</td><td>$4.00</td><td>$19.72</td><td>$22.59</td><td>n/a</td><td>40 / 30</td><td>Top of page</td></tr>
+<tr><td>ai ad creative</td><td>170</td><td>$7.06</td><td>$32.79</td><td>$19.77</td><td>n/a</td><td>30 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>ai ad creatives</td><td>170</td><td>$7.06</td><td>$32.79</td><td>$19.77</td><td>n/a</td><td>30 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>ad generator ai</td><td>140</td><td>$9.49</td><td>$43.04</td><td>$34.15</td><td>n/a</td><td>20 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>ad creator ai</td><td>110</td><td>$10.11</td><td>$45.12</td><td>$29.37</td><td>n/a</td><td>10 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>free ad maker ai</td><td>110</td><td>$5.92</td><td>$32.46</td><td>$36.45</td><td>n/a</td><td>20 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>free ad generator</td><td>110</td><td>$6.20</td><td>$30.15</td><td>$27.95</td><td>n/a</td><td>20 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>ai advertising tool</td><td>110</td><td>$10.11</td><td>$39.01</td><td>$62.55</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ai ad creative generator</td><td>90</td><td>$8.88</td><td>$50.51</td><td>$46.72</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ad maker online</td><td>70</td><td>$11.24</td><td>$41.55</td><td>$61.89</td><td>n/a</td><td>20 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ai product ads</td><td>70</td><td>$7.49</td><td>$37.21</td><td>$15.58</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>best ad maker</td><td>50</td><td>$6.70</td><td>$30.81</td><td>$43.12</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ai ad tool</td><td>40</td><td>$11.36</td><td>$42.61</td><td>$29.64</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ad maker app</td><td>30</td><td>$7.08</td><td>$30.34</td><td>$28.98</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ad making app</td><td>30</td><td>$7.08</td><td>$30.34</td><td>$28.98</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ad making software</td><td>30</td><td>$4.70</td><td>$39.39</td><td>$24.89</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ad creative generator</td><td>20</td><td>$9.43</td><td>$33.40</td><td>$29.98</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr></tbody></table></div>
+<h3>AI video and commercial ads · max CPC $20 · lands on /ads-maker</h3><div class='tw'><table><thead><tr><th>Keyword (exact + phrase)</th><th>US searches/mo</th><th>Google low top-of-page bid</th><th>Google high top-of-page bid</th><th>Google avg CPC paid</th><th>SpyFu rival exact CPC</th><th>UK / CA searches</th><th>Where $20 lands us</th></tr></thead><tbody><tr><td>free ai ad video generator</td><td>720</td><td>$3.99</td><td>$22.54</td><td>$19.10</td><td>n/a</td><td>140 / 90</td><td>Page 1, some top</td></tr>
+<tr><td>ai commercial generator</td><td>590</td><td>$7.10</td><td>$30.29</td><td>$26.42</td><td>n/a</td><td>10 / 50</td><td>Page 1, some top</td></tr>
+<tr><td>video ad maker</td><td>480</td><td>$8.00</td><td>$39.32</td><td>$35.38</td><td>$7.50</td><td>90 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>video ad creator</td><td>480</td><td>$8.00</td><td>$39.32</td><td>$35.38</td><td>$9.48</td><td>90 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>ad video maker</td><td>480</td><td>$8.00</td><td>$39.32</td><td>$35.38</td><td>n/a</td><td>90 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>video ad generator</td><td>480</td><td>$8.00</td><td>$39.32</td><td>$35.38</td><td>n/a</td><td>90 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>ai video ad generator</td><td>390</td><td>$8.86</td><td>$43.80</td><td>$42.95</td><td>n/a</td><td>50 / 40</td><td>Page 1, some top</td></tr>
+<tr><td>commercial maker</td><td>390</td><td>$7.10</td><td>$35.67</td><td>$36.25</td><td>n/a</td><td>10 / 30</td><td>Page 1, some top</td></tr>
+<tr><td>ai video ads</td><td>320</td><td>$7.00</td><td>$35.89</td><td>$31.96</td><td>n/a</td><td>50 / 40</td><td>Page 1, some top</td></tr>
+<tr><td>ai commercial maker</td><td>210</td><td>$7.40</td><td>$27.33</td><td>$25.11</td><td>n/a</td><td>10 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>make a commercial</td><td>170</td><td>$7.66</td><td>$31.75</td><td>$28.84</td><td>$5.64</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ai video ad maker</td><td>90</td><td>$7.34</td><td>$30.62</td><td>$35.17</td><td>n/a</td><td>10 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>ai video ads generator</td><td>70</td><td>$9.99</td><td>$40.32</td><td>$56.96</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>create video ads with ai</td><td>50</td><td>$10.73</td><td>$73.01</td><td>$47.55</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr></tbody></table></div>
+<h3>Facebook and Instagram ad maker · max CPC $20 · lands on /ads-maker</h3><div class='tw'><table><thead><tr><th>Keyword (exact + phrase)</th><th>US searches/mo</th><th>Google low top-of-page bid</th><th>Google high top-of-page bid</th><th>Google avg CPC paid</th><th>SpyFu rival exact CPC</th><th>UK / CA searches</th><th>Where $20 lands us</th></tr></thead><tbody><tr><td>facebook ad generator</td><td>170</td><td>$7.08</td><td>$46.58</td><td>$38.73</td><td>n/a</td><td>50 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>facebook ad creator</td><td>170</td><td>$7.08</td><td>$46.58</td><td>$38.73</td><td>n/a</td><td>50 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>facebook ads creator</td><td>170</td><td>$7.08</td><td>$46.58</td><td>$38.73</td><td>n/a</td><td>50 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>create facebook ad</td><td>170</td><td>$7.08</td><td>$46.58</td><td>$38.73</td><td>$8.49</td><td>50 / 20</td><td>Page 1, some top</td></tr>
+<tr><td>instagram ad maker</td><td>90</td><td>$5.31</td><td>$24.67</td><td>$38.56</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>facebook ad maker</td><td>70</td><td>$4.96</td><td>$36.44</td><td>$14.40</td><td>$4.81</td><td>20 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>instagram ad generator</td><td>20</td><td>$3.18</td><td>$22.98</td><td>$41.43</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>meta ad generator</td><td>20</td><td>$5.23</td><td>$29.36</td><td>$14.06</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr></tbody></table></div>
+<h3>AI UGC ads · max CPC $12 · lands on /ugc-ads</h3><div class='tw'><table><thead><tr><th>Keyword (exact + phrase)</th><th>US searches/mo</th><th>Google low top-of-page bid</th><th>Google high top-of-page bid</th><th>Google avg CPC paid</th><th>SpyFu rival exact CPC</th><th>UK / CA searches</th><th>Where $12 lands us</th></tr></thead><tbody><tr><td>ai ugc</td><td>1,900</td><td>$2.59</td><td>$21.02</td><td>$16.32</td><td>n/a</td><td>320 / 260</td><td>Page 1, some top</td></tr>
+<tr><td>ugc ads</td><td>1,300</td><td>$2.77</td><td>$21.71</td><td>$18.41</td><td>n/a</td><td>260 / 210</td><td>Page 1, some top</td></tr>
+<tr><td>ai ugc video generator</td><td>390</td><td>$4.20</td><td>$26.91</td><td>$18.96</td><td>n/a</td><td>90 / 70</td><td>Page 1, some top</td></tr>
+<tr><td>ai ugc ads</td><td>260</td><td>$4.77</td><td>$51.03</td><td>$34.14</td><td>n/a</td><td>40 / 40</td><td>Page 1, some top</td></tr>
+<tr><td>create ugc ai</td><td>210</td><td>$2.97</td><td>$18.48</td><td>$17.17</td><td>n/a</td><td>40 / 30</td><td>Page 1, some top</td></tr>
+<tr><td>ugc style ads</td><td>90</td><td>$2.01</td><td>$25.02</td><td>$12.21</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ugc ads ai</td><td>70</td><td>$3.65</td><td>$25.14</td><td>$16.71</td><td>n/a</td><td>20 / 30</td><td>Page 1, some top</td></tr>
+<tr><td>ai ugc generator</td><td>70</td><td>$3.85</td><td>$20.20</td><td>$16.08</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ugc video ads</td><td>70</td><td>$6.17</td><td>$57.87</td><td>$23.37</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ugc ads creator</td><td>70</td><td>$7.00</td><td>$58.43</td><td>$47.82</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ugc ad generator</td><td>20</td><td>$7.45</td><td>$39.15</td><td>$54.53</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr>
+<tr><td>ai ugc ads generator</td><td>10</td><td>$4.78</td><td>$32.17</td><td>$17.55</td><td>n/a</td><td>10 / 10</td><td>Page 1, some top</td></tr></tbody></table></div>
+<h2 id="out">Left out on purpose</h2>
+<ul>
+<li>Competitor names (Zeely AI 18,100 US searches, Arcads 5,400, Creatify 5,400, TopView 4,400, AdCreative 2,400). People searching a brand want that brand. This campaign is ad-making intent only.</li>
+<li>"ai ads" and "ai advertisement" (8,100 each). Mostly news and curiosity searches about AI in advertising.</li>
+<li>Ads-manager and login searches (Meta Ads Manager 90,500, OpenAI Ads Manager 3,600), Canva searches and free AI video generators. Navigational or the wrong product.</li>
+<li>"ugc creator" (49,500) and "make ugc" (MakeUGC brand). Creators looking for work, or a rival's name.</li>
+</ul>
+<h2 id="neg">Negatives (campaign level, phrase)</h2>
+<p>jobs, job, hiring, salary, career, course, courses, certification, tutorial, how to become, ugc creator jobs, become a ugc creator, ugc rates, ugc portfolio, agency, agencies, freelancer, fiverr, upwork, canva, adobe, capcut, meta ads manager, ads manager, ads manager login, login, sign in, google ads, adsense, blocker, ad blocker, remove ads, adblock, ad free, poster, flyer, brochure, print, newspaper, classified, billboard, tv commercial cost, super bowl, funny, worst, meme generator, fake, examples pdf, reddit, wikipedia, definition, meaning, what is, real estate, car, cars, political, chatgpt ads, openai ads</p>
+<h2 id="rules">Scale and stop rules</h2>
+<ul>
+<li>First 48 hours: if impression share lost to rank is over 50% on a group, raise that group's max CPC by $5, up to $30. Not getting clicks means the bid is too low, not that Google needs time.</li>
+<li>At $1,000 spent: keep and raise the budget to $300/day if cost per sign-up is $40 or less, or if at least 1 trial started.</li>
+<li>Between $40 and $80 per sign-up with no trial: cut max CPCs by 25% and keep running.</li>
+<li>Over $80 per sign-up, or no first ad generated: pause.</li>
+<li>Per keyword: pause any keyword with $150 spent and no sign-up.</li>
+</ul>
+<h2 id="launch">Launch steps (after your OK)</h2>
+<ol>
+<li>Build the campaign through the existing Google Ads Script (12830826) and read it back.</li>
+<li>Pause Core (24597575971), UGC and Product Media (24597575938), Competitors (24597575941) and MF relaunch (24595275509).</li>
+<li>Enable the new campaign and log it to CPMA action_log.</li>
+<li>Send the drafted note to Brevo's search team asking them to exclude ads.brevo.com (your send).</li>
+<li>Check impressions and impression share in the web interface after a few hours of serving.</li>
+</ol>
+</div></body></html>
