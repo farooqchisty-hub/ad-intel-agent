@@ -88,7 +88,7 @@ td .p{color:var(--mut);font-size:12.5px;margin-left:4px}
 <header class="band"><div class="wrap top">
   <div>
     <h1>Ad Studio launch tracker</h1>
-    <p class="deck">Puru's launch post on X and LinkedIn (8 Dec, 19:49 IST): how far it travelled, and what it did on ads.brevo.com. Updates every 6 hours until 16 Dec.</p>
+    <p class="deck">Puru's launch post on X and LinkedIn (8 Dec, 19:49 IST): how far it travelled, and what it did on ads.brevo.com. Updates every hour until 12 Dec (05:30 IST), then every 6 hours until 16 Dec.</p>
   </div>
   <div class="meta">
     <span class="live"><span class="dot" id="dot"></span><span id="upd">Loading</span></span>
@@ -314,10 +314,11 @@ function render(S) {
   const LAUNCH = Date.parse(S.launch), now = Date.parse(S.generated_at);
   $('lx').href = S.links.x; $('lli').href = S.links.linkedin;
   $('upd').textContent = 'Updated ' + istT(now) + ' IST';
-  const next = new Date(now); next.setUTCMinutes(5, 0, 0); next.setUTCHours(Math.floor(next.getUTCHours() / 6) * 6); while (next <= now) next.setUTCHours(next.getUTCHours() + 6);
+  const HU = Date.parse(S.hourly_until || '2026-12-12T00:00:00Z'), step = (t) => (t >= HU ? 6 : 1);
+  const next = new Date(now); next.setUTCMinutes(5, 0, 0); if (next <= now) next.setUTCHours(next.getUTCHours() + 1); while (next.getTime() >= HU && next.getUTCHours() % 6) next.setUTCHours(next.getUTCHours() + 1);
   const ended = now >= Date.parse(S.end) - 3600e3;
   $('age').textContent = ended ? 'Tracking window closed (16 Dec)' : 'Next update about ' + istT(Math.max(next.getTime(), Date.now())) + ' IST';
-  $('dot').classList.toggle('on', Date.now() - now < 7 * 3600e3);
+  $('dot').classList.toggle('on', Date.now() - now < (step(now) + 1) * 3600e3);
   const probs = [...(so.errors || []), ...(pr.errors || [])];
   $('warn').style.display = probs.length || (pr.stale || []).length ? 'block' : 'none';
   $('warn').textContent = probs.length || (pr.stale || []).length ? 'Some parts did not refresh in the last update and show the last good numbers: ' + [...(pr.stale || []), ...probs.map((e) => e.split(':')[0])].join(', ') : '';
@@ -464,7 +465,7 @@ function render(S) {
   // notes
   const c = S.cost || {};
   $('notes').innerHTML = [
-    `<p><b>Views on X</b> are X's public view count for Puru's post, read every 6 hours. Quote posts are found through X search and each one's own views are added. A repost has no views of its own: those views count on Puru's post.</p>`,
+    `<p><b>Views on X</b> are X's public view count for Puru's post, read at every update. Quote posts are found through X search and each one's own views are added. A repost has no views of its own: those views count on Puru's post.</p>`,
     `<p><b>Follower reach</b> adds up the followers of every account that reposted or quoted. It is the audience they could reach, not views.</p>`,
     `<p><b>LinkedIn</b> gives reactions, comments and reposts to anyone. Impressions are visible only to Puru, so they aren't here.</p>`,
     `<p><b>From the launch</b> means new people: their first-ever ads.brevo.com visit came after launch, from X, LinkedIn or Direct. X and LinkedIn are read from the referrer (t.co, linkedin.com) and from the browser signature, because their in-app browsers often drop the referrer. The X and LinkedIn funnels also include returning users who clicked through from the posts.</p>`,
@@ -472,7 +473,7 @@ function render(S) {
     `<p><b>Sign-ups</b> count the SignUp event. Accounts created automatically from inside Brevo or PushOwl don't fire it. <b>Started an ad</b> is Start Generation, <b>ads generated</b> is Completed Generation, <b>downloaded</b> is Download generation (all PostHog).</p>`,
     `<p><b>Trials and checkouts</b> are paid checkouts: a 3-day trial or a direct buy, top-ups left out, team accounts marked. <b>Paid</b> means the trial's first charge went through. That comes from Metabase billing through the Ad Studio live feed, so a trial shows as paid about 3 days after it starts.</p>`,
     `<p><b>Last week</b> is the same hours exactly 7 days earlier, for new people from the same three sources. Times are IST. Launch: 8 Dec 2026, 19:49 IST. Social tracking started 9 Dec, 02:24 IST; before that the charts show the launch point only.</p>`,
-    `<p><b>Refresh</b>: a Cloudflare Worker reads X and LinkedIn through treg and the product numbers through PostHog every 6 hours (05:35, 11:35, 17:35 and 23:35 IST), until 16 Dec. Data cost so far: $${(c.treg_usd_total || 0).toFixed(2)} over ${c.runs || 0} runs. Billing outcome last read ${pr.billing_at ? istT(Date.parse(pr.billing_at)) + ' IST' : 'n/a'}.</p>`,
+    `<p><b>Refresh</b>: a Cloudflare Worker reads X and LinkedIn through treg and the product numbers through PostHog at 5 past every hour until 12 Dec 05:30 IST, then every 6 hours (05:35, 11:35, 17:35 and 23:35 IST) until 16 Dec. Data cost so far: $${(c.treg_usd_total || 0).toFixed(2)} over ${c.runs || 0} runs. Billing outcome last read ${pr.billing_at ? istT(Date.parse(pr.billing_at)) + ' IST' : 'n/a'}.</p>`,
   ].join('');
 }
 
