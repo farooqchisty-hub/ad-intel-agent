@@ -212,7 +212,8 @@ function bars(host, o) {
   const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': o.label }, host);
   const ymax = niceMax(Math.max(1, ...o.bars.map((b) => Math.max(b.v, b.mark || 0)), o.avg || 0));
   const Y = (v) => H - m.b - (H - m.t - m.b) * (v / ymax);
-  for (let i = 0; i <= 3; i++) { const v = ymax * i / 3, y = Y(v); el('line', { x1: m.l, x2: W - m.r, y1: y, y2: y, stroke: i ? 'var(--grid)' : 'var(--rule)' }, svg); el('text', { x: m.l - 6, y: y + 4, 'text-anchor': 'end' }, svg).textContent = f1(v); }
+  const nt = [4, 5, 3, 2].find((t) => Number.isInteger(ymax / t)) || 4;
+  for (let i = 0; i <= nt; i++) { const v = ymax * i / nt, y = Y(v); el('line', { x1: m.l, x2: W - m.r, y1: y, y2: y, stroke: i ? 'var(--grid)' : 'var(--rule)' }, svg); el('text', { x: m.l - 6, y: y + 4, 'text-anchor': 'end' }, svg).textContent = f1(v); }
   const n = o.bars.length, slot = (W - m.l - m.r) / n, bw = Math.max(2, slot - 2);
   o.bars.forEach((b, i) => {
     const x = m.l + i * slot + 1, y = Y(b.v), h = Math.max(0, H - m.b - y);
@@ -234,8 +235,8 @@ function renderDirect(D, LAUNCH) {
     ['New visitors from Direct', 'v', 'Direct'], ['New visitors from X', 'v', 'X'], ['New visitors from LinkedIn', 'v', 'LinkedIn'], ['New visitors from X + LinkedIn + Direct', 'v', 'X + LinkedIn + Direct'], ['All new visitors', 'v', 'All'],
   ];
   const fullDays = [...Array(cur).keys()];
-  const verdict = (x, m, s) => { const z = s ? (x - m) / s : (x > m ? 9 : 0); return z >= 3 ? '<b class="up">far above normal</b>' : z >= 1.5 ? '<b class="up">above normal</b>' : z <= -1.5 ? '<b class="down">below normal</b>' : 'normal'; };
-  $('dirtab').innerHTML = `<thead><tr><th class="l"></th><th>Normal day</th><th>Normal range</th>${fullDays.map((d) => `<th>${dayLbl(d)}</th>`).join('')}<th>Normal by hour ${partH}</th><th>${dayLbl(cur)} so far (${D.cur_off_h} h)</th><th>Extra</th><th class="l">Verdict</th></tr></thead><tbody>` +
+  const verdict = (x, m, s) => { const z = s ? (x - m) / s : (x > m ? 9 : 0); return z >= 3 ? '<b class="up">far above</b>' : z >= 1.5 ? '<b class="up">above</b>' : z <= -1.5 ? '<b class="down">below</b>' : 'normal'; };
+  $('dirtab').innerHTML = `<thead><tr><th class="l"></th><th>Normal day</th><th>Normal range</th>${fullDays.map((d) => `<th>${dayLbl(d)}</th>`).join('')}<th>Normal, first ${partH} h</th><th>${dayLbl(cur)} so far (${D.cur_off_h} h)</th><th>Extra</th><th class="l">Verdict</th></tr></thead><tbody>` +
     rows.map(([lab, k, g], i) => {
       const pre = D.pre[k][g], part = D.pre_part[k][g], post = D.post[k][g];
       const now = post[cur], mp = mean(part), sp = sdev(part);
