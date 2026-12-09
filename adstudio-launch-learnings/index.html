@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad Studio launch learnings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#16181d;--ink2:#5b6270;--line:#e7e9ee;--accent:#0b996e;--tint:#eef8f4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121417;--ink:#eceef2;--ink2:#9aa1ad;--line:#262a31;--accent:#2fc08f;--tint:#16261f}}
+:root[data-theme="dark"]{--bg:#121417;--ink:#eceef2;--ink2:#9aa1ad;--line:#262a31;--accent:#2fc08f;--tint:#16261f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:780px;margin:0 auto;padding:40px 16px 48px}
+.eyebrow{color:var(--accent);font-weight:600;font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+h1{font-size:28px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.meta{color:var(--ink2);font-size:13px;margin:0 0 22px}
+.headline{background:var(--tint);border-left:3px solid var(--accent);padding:14px 16px;border-radius:6px;font-size:16px;font-weight:500;margin:0 0 26px}
+ol{list-style:none;counter-reset:n;margin:0;padding:0}
+li{counter-increment:n;display:grid;grid-template-columns:32px 1fr;column-gap:12px;padding:13px 0;border-top:1px solid var(--line)}
+li::before{content:counter(n);grid-row:span 2;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+li h2{font-size:15.5px;margin:0 0 3px;font-weight:600}
+li p{margin:0;color:var(--ink2)}
+footer{border-top:1px solid var(--line);margin-top:8px;padding-top:14px;color:var(--ink2);font-size:12.5px}
+footer a{color:var(--accent)}
+@media print{main{padding:20px 0}body{font-size:13px}li{padding:8px 0}}
+</style></head>
+<body><main>
+<p class="eyebrow">Brevo Ad Studio launch, 8 Dec 2026</p>
+<h1>What I learned from the launch</h1>
+<p class="meta">Farooq, Head of Growth, Brevo Ecommerce · 9 Dec 2026 · first 16 hours of data</p>
+<p class="headline">Reach landed, customers didn&#x27;t. 361K X views and 55 LinkedIn reactions brought about 100 extra visitors and 4 extra sign-ups in 16 hours. Meta ads brought 58 in that time.</p>
+<ol>
+<li><h2>The product is a commodity. The launch machine is the edge.</h2><p>Fastlane, Goose, Atria and we pitch almost the same thing: AI that turns your store into ready-to-run ads. Fastlane got 3.68M views, Goose 616K, us 115K.</p></li>
+<li><h2>They run a campaign calendar, not one launch</h2><p>Higgsfield runs 3 to 4 campaigns a month, Creatify 1 to 4 offers, Arcads 2 to 5 launches. Their launch posts get 15x to 2,000x their normal reach.</p></li>
+<li><h2>Every launch carries an offer with a deadline</h2><p>Creatify: 50% off for 48h. Arcads: 72h unlimited. Higgsfield: 7 to 33 days unlimited. Unlimited drew 3.8x the views of Arcads&#x27; 50% sale. Ours: the usual 3 free ads.</p></li>
+<li><h2>Ride frontier releases as a launch partner, not after them</h2><p>Higgsfield launched HappyWan as its partner: 1.84M views. Its Nano Banana 3 post went up 8.5h late: 34K. Fastlane&#x27;s posts using Claude&#x27;s name: 2.6M to 3.7M.</p></li>
+<li><h2>Comment-to-get beats &quot;reply with your store link&quot;</h2><p>Goose&#x27;s &quot;Comment Goose&quot; post: 1,290 replies. Arcads&#x27; co-founder: 4,449 on one post. Our ask: 38 replies, 0 store links. Use a one-word trigger, then DM the offer.</p></li>
+<li><h2>Founder-led needs a trail and a steady cadence</h2><p>Puru on X: 1,500 followers, median 151 views, no Ad Studio posts in the 2 weeks before. LinkedIn: silent 53 days. Fastlane&#x27;s founder: 6,223 posts since June 2025.</p></li>
+<li><h2>Wrong creator mix, all in one burst</h2><p>AI-news accounts over 100K followers got views from 4.9% of their followers. Creators under 20K got 63.8%. 23 of 25 posted within 75 minutes. X sign-ups: 0.</p></li>
+<li><h2>Video: right format, wrong hook</h2><p>Winning launch films are also 74 to 84s cinematic landscape. Ours opens on a 3s black title card, shows the product at about 40s, and ends with no URL.</p></li>
+<li><h2>No bio link, no UTM</h2><p>Puru&#x27;s X bio links to his book; @BrevoEcommerce&#x27;s to brevo.com/ecommerce. The launch link had no UTM. X sent 37 visitors from 361K views. Direct ran 3x normal, untraceable.</p></li>
+<li><h2>Owned channels beat rented ones, and went out a day late</h2><p>In those 16 hours, email brought 131 visitors and 16 sign-ups; X brought 37 and none. AppSumo (1,154 buyers) and Slack (188 members) went out a day later.</p></li>
+</ol>
+<footer>Our numbers: <a href="https://farooqchisty-hub.github.io/ad-intel-agent/adstudio-launch-tracker/">launch tracker</a> (PostHog, team accounts excluded; X data pulled 9 Dec, 06:00 UTC). Competitor numbers: their public X posts from Dec 2025 to Dec 2026, pulled 9 Dec; every view count quoted here was re-checked. Revenue and ARR figures are the companies' own claims.</footer>
+</main></body></html>
